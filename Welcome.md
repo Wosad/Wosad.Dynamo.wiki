@@ -1,1 +1,0 @@
-Welcome to the Wosad.Dynamo wiki and thank you for your interest. Wosad is the first open-source structural design software, which aims to automate structural engineering design calculations commonly done by hand, using spreadsheets (like Excel) or computer algebra systems (like Mathcad).
