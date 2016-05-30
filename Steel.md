@@ -7,16 +7,40 @@ Below is the list of available nodes:
 
 #General
 
+| <sub>Node name </sub>       | <sub>Description</sub>
+| ------------- |:-------------|
+
 #Tension
+
+| <sub>Node name </sub>       | <sub>Description</sub>
+| ------------- |:-------------|
 
 #Compression
 
+| <sub>Node name </sub>       | <sub>Description</sub>
+| ------------- |:-------------|
+
 #Flexure
+
+| <sub>Node name </sub>       | <sub>Description</sub>
+| ------------- |:-------------|
 
 #Shear
 
+| <sub>Node name </sub>       | <sub>Description</sub>
+| ------------- |:-------------|
+
 #Combination
+
+| <sub>Node name </sub>       | <sub>Description</sub>
+| ------------- |:-------------|
 
 #Composite
 
+| <sub>Node name </sub>       | <sub>Description</sub>
+| ------------- |:-------------|
+
 #Connection
+
+| <sub>Node name </sub>       | <sub>Description</sub>
+| ------------- |:-------------|
