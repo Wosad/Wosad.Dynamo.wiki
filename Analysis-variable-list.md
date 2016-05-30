@@ -7,7 +7,7 @@ The following variables are used in analysis calculations:
 <sub>BeamForcesCaseId</sub>|<sub>Case ID used in calculation of the beam forces</sub>|<sub>string</sub>
 <sub>BeamDeflectionCaseId</sub>|<sub>Case ID used in calculation of the beam deflection</sub>|<sub>string</sub>
 <sub>AngleRotation</sub>|<sub>Indicates whether the horizontal leg of angle is at top or bottom of section</sub>|<sub>string</sub>
-<sub>AngleOrientation</sub>|<sub>Ondicates whether the long leg of unequal leg angle is vertical or horizontal</sub>|<sub>string</sub>
+<sub>AngleOrientation</sub>|<sub>Indicates whether the long leg of unequal leg angle is vertical or horizontal</sub>|<sub>string</sub>
 <sub>A</sub>|<sub>Area of cross section</sub>|<sub>double</sub>
 <sub>a</sub>|<sub>Torsional property of  cross-section</sub>|<sub>double</sub>
 <sub>a_load</sub>|<sub>Load offset dimension</sub>|<sub>double</sub>
