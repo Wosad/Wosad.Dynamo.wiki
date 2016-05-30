@@ -1,601 +1,601 @@
 List of variables used in steel calculation nodes:
 
-| Variable name        | Description           | Data type  |
+| <sub>Variable </sub>       | <sub>Description</sub>           | <sub>Data type</sub>  |
 | ------------- |:-------------| :-----|
-BeamCopeCase|Identifies beam cope condition for stability calculations: single cope vs double cope|string
-BasePlateShapeId|Distinguishes between steel member shapes for base plate (I-shape, rectangular, circular etc)|string
-BendingAxis|Distinguishes between bending with respect to section x-axis vs x-axis|string
-BoltFayingSurfaceClass|Identifies the type of faying surface for a slip critical bolt|string
-BoltFillerCase|Distinguishes between filler cases for slip-critical bolt capacity calculations|string
-BoltHoleDeformationType|Identifies of bolt deformation is a design consideration|string
-BoltHoleType|Type of bolt hole|string
-BoltMaterialId|Bolt material specification|string
-BoltThreadCase|Identifies whether threads are included or excluded from shear planes|string
-BoltType|Distinguishes between bearing and slip-critical bolts|string
-CombinationCaseId|Defines a type of interaction equation to be used|string
-ConnectionElementFlexureGroup|Defines the type of element for flexural checks of connected element|string
-FlexuralBracingCase|Identifies the type of lateral bracing for a flexural member|string
-FlexuralCompressionLocation|Identifies whether top or bottom fiber of the section are subject to flexural compression (depending on the sign of moment)|string
-GussetPlateConfigurationCompactness|Distinguishes between compact and noncompact configuration for gusset effective length factor|string
-GussetPlateConfigurationId|Type of gusset plate configuration for calculation of effective length|string
-HeadedAnchorDeckCondition|Identifies whether deck runs parallel or perpendicular to beam or there is no deck|string
-HeadedAnchorWeldCase|Identifies the type of welding between the anchor and shape (through deck or not)|string
-LocalBucklingCaseID|Defines element case for local buckling checks|string
-LocalBucklingClassification|Defines shapes compactness for local buckling|string
-LocalBucklingClassificationFlexure|Defines shapes compactness for local buckling, for flexure|string
-LocalBucklingClassificationCompression|Defines shapes compactness for local buckling, for axial compression|string
-ShearAreaCaseId|Case selection for shear area calculations in affected elements in connections (block shear, shear yielding, shear rupture).Values are: StraightLine,TBlock,UBlock,Lblock|string
-NonCircularShearCase|Shape type for shear|string
-ShearLagCaseId|Defines the type of tension element for shear lag calculation|string
-SteelMaterialId|Steel material|string
-SteelSection|Steel section group|string
-SteelShapeGroupFlexure|Type of steel shape for flexural calculations|string
-SteelShapeId|Section name from steel shape database|string
-StressDistibutionType|Type of stress distribution in connected element|string
-WeldGroupPattern|Weld group pattern type|string
-WeldLoadTypeId|Type of load on weld  under consideration|string
-WeldType|Weld type|string
-Shape|Shape object |CustomProfile
-BasePlateShape|Base plate shape object , created from inut parameters|string
-CompressionFlangeRestrained|Identifies whether comression flange is restrained|bool
-IgnoreBaseMetalChecks|Indicates whether weld strength calculation should include base metal checks|bool
-IsCompactDoublySymmetricForFlexure|Indicates whether shape is compact for flexure and doubly symmetric|bool
-IsBoltedSplice|Identifies whether member is spliced using bolted plates|bool
-IsEndLoadedConnectionWithLengthEfect|Indicates if connection is end loaded  with a fastener pattern length greater than 38 in|bool
-IsGussetCompactConfiguration|Indicates whether gusset plate configuration is compact (per Design Guide 29 Appendix C)|bool
-IsLoadOutOfPlane|Indicates whether the load on bolt group is not in the plane of welds. In such case eccentricity is measured normal to the plane of welds.|bool
-Is_SAW_member|Indicates whether HSS is a ERW or SAW|bool
-IsTensionOrShear|Identifies whether limit state involves tension or shear (for bolt dimension calculations)|bool
-IsUnstiffenedHollowSection|Distinguishes between connections made using bolts that pass completely through an unstiffened box member or HSS and all other cases|bool
-HasHolesInTensionFlange|Identifies if member has holes in tension flange, for checking tension rupture of flange per F13|bool
-PanelDeformationConsideredInAnalysis|Identifies whether the effect of panel-zone deformation on frame stability is  considered in the analysis|bool
-IsRolledMember|Identifies if member is rolled or built up from individual plates or shapes|bool
-IsApplicable|Identifies whether the selected limit state is applicable|bool
-IsApplicableLimitState|Identifies whether the selected limit state is applicable|bool
-IncludeDistortionalMomentForces|Identifies whether distortional moment is accounted for in calculation of braced connection forces|bool
-IsPartiallyWeldedWithTransverseWelds|PartiallyWeldedWithTransverseWelds">Identifies whether this is a tension members where the tension load is transmitted only by transverse welds to some but not all of the cross-sectional elements|bool
-IsOpenOpenTensionSection|Distinguishes an open cross section (such as W, M, S, C or HP shapes, WTs, STs, and single and double angles) from closed sections (such as HSS sections, plates).|bool
-IsBoltedSplice|Identifies whether member is spliced using bolted plates|bool
-A|Cross-sectional area|double
-A_1|Loaded area of concrete|double
-A_1|Area of steel concentrically bearing on a concrete support |double
-A_2|Maximum area of the portion of the supporting surface that is geometrically similar to and concentric with the loaded area |double
-A_b|Nominal unthreaded body area of bolt or threaded part |double
-A_base|Area of base metal in a welded connection|double
-A_bi|Cross-sectional area of the overlapping branch |double
-A_bj|Cross-sectional area of the overlapped branch|double
-A_BM|Cross-sectional area of the base metal |double
-A_c|Area of concrete|double
-A_connected|Area of directly connected elements (to be used for Case 3 from AISC Table D3.1)|double
-A_e|Effective net area|double
-A_fc|Area of compression flange |double
-A_fg|Gross area of tension flange |double
-A_fn|Net area of tension flange |double
-A_ft|Area of tension flange |double
-A_g|Gross cross-sectional area of member|double
-A_gv|Gross area subject to shear|double
-A_n|Net area of member  |double
-A_nBase|Area of base metal in a welded connection|double
-A_nt|Net area subject to tension|double
-A_nTransverse|Area of elements  connected only by transverse welds (applicable only if no longitudinal welds are used)|double
-A_nv|Net area subject to shear|double
-A_pb|Projected area in bearing|double
-A_s|Cross-sectional area of steel section |double
-A_sa|Cross-sectional area of steel headed stud anchor |double
-A_sf|Area on the shear failure path |double
-A_sr|Area of continuous reinforcing bars|double
-A_t|Net area in tension|double
-A_ub|External force at braced connection|double
-A_w|Area of web the overall depth times the web thickness dtw |double
-A_wei|Effective area of weld throat of any i-th weld element|double
-A_weld|Effective area of the weld|double
-B|Overall width of rectangular steel section along face transferring load or overall width of rectangular HSS member |double
-B_1|Multiplier to account for P-delta effects|double
-B_2|Multiplier to account for P-Delta effects|double
-B_b|Overall width of rectangular HSS branch member measured 90degrees to the plane of the connection |double
-B_bi|Overall width of the overlapping branch  |double
-B_bj|Overall width of the overlapped branch |double
-B_bolt|Design bolt tension using nominal tensile strength of bolt or modified to include effects of shear stress|double
-B_bp|Base plate width (for I-shaped column measured parallel to the weak-axis of the shape)|double
-B_c|Bolt tensile strength for prying action|double
-B_p|Width of plate measured 90degrees to the plane of the connection |double
-Bolts|Collection of bolt objects |double
-C|HSS torsional constant|double
-C_2|Edge distance increment |double
-C_b|Lateral-torsional buckling modification factor for nonuniform moment diagrams |double
-C_BoltGroup|Coefficient for eccentrically loaded bolt group|double
-C_d|Coefficient accounting for increased required bracing stiffness at inflection point  |double
-C_f|Constant for the fatigue category|double
-C_m|Coefficient accounting for nonuniform moment  |double
-C_p|Ponding flexibility coefficient for primary member in a flat roof  |double
-C_prime|Coefficient for bolt group subjected to pure moment|double
-C_r|Coefficient for web sidesway buckling |double
-C_s|Ponding flexibility coefficient for secondary member in a flat roof  |double
-C_v|Web shear coefficient |double
-C_w|Warping constant|double
-C_WeldGroup|Coefficient for eccentrically loaded weld group|double
-D|Outside diameter of round HSS |double
-D_b|Outside diameter of round HSS branch member  |double
-D_u|In slip-critical connections a multiplier that reflects the ratio of the mean installed bolt pretension to the specified minimum bolt pretension  |double
-DeltaV_b|Reduction in beam shear force component of brace force (per Uniform Force Method special case 2)|double
-E|Modulus of elasticity of steel|double
-E_c|Modulus of elasticity of concrete|double
-E_c_T|Modulus of elasticity of concrete at elevated temperature |double
-E_s|Modulus of elasticity of steel|double
-E_T|Elastic modulus of elasticity of steel at elevated temperature|double
-EI_eff|Effective stiffness of composite section|double
-F_c|Available stress|double
-F_ca|Available axial stress at the point of consideration |double
-F_cbw|Available flexural stress at the point of consideration|double
-F_cbz|Available flexural stress at the point of consideration|double
-F_cr|Critical stress|double
-F_cry|Critical stress about the y-axis of symmetry |double
-F_crz|Critical torsional buckling stress |double
-F_e|Elastic buckling stress|double
-F_e_T|Critical elastic buckling stress with the elastic modulus E_T at elevated temperature|double
-F_ex|Flexural elastic buckling stress about the major principal axis |double
-F_EXX|Filler metal classification strength|double
-F_ey|Flexural elastic buckling stress about the major principal axis |double
-F_ez|Torsional elastic buckling stress|double
-F_in|Nominal bond stress|double
-F_L|Magnitude of flexural stress in compression flange at which flange local buckling or lateral-torsional buckling is influenced by yielding|double
-F_n|Nominal stress|double
-F_n|Nominal tensile stress Fnt or shear stress Fnv|double
-F_nBM|Nominal stress of the base metal|double
-F_nt|Nominal tensile stress|double
-F_nt_prime|Nominal tensile stress modified to include the effects of shear stress |double
-F_nv|Nominal shear stress|double
-F_nw|Nominal stress of the weld metal |double
-F_nw|Nominal stress of the weld metalwith no increase in strength due to directionality of load |double
-F_nwi|Nominal stress in ith weld element  |double
-F_nwix|x component of nominal stress Fnwi  |double
-F_nwiy|y component of nominal stress Fnwi  |double
-F_p_T|Proportional limit at elevated temperatures  |double
-F_SR|Allowable stress range |double
-F_TH|Threshold allowable stress range maximum stress range for indefinite design life |double
-F_u|Specified minimum tensile strength  |double
-F_u_T|Minimum tensile strength at elevated temperature |double
-F_y|Specified minimum yield stress|double
-F_y_T|Yield stress at elevated temperature  |double
-F_yb|Specified minimum yield stress of HSS branch member material |double
-F_ybi|Specified minimum yield stress of the overlapping branch material |double
-F_ybj|Specified minimum yield stress of the overlapped branch material |double
-F_ybm|Specified minimum yield stress of beam   |double
-F_yf|Specified minimum yield stress of flange  |double
-F_yp|Specified minimum yield stress of plate   |double
-F_ysr|Specified minimum yield stress of reinforcing bars   |double
-F_yst|Specified minimum yield stress of the stiffener material |double
-F_yw|Specified minimum yield stress of the web material |double
-G|Shear modulus of elasticity of steel|double
-G_T|Shear modulus of elasticity of steel at elevated temperature |double
-H|Overall height of rectangular HSS member (for HSS connections H is measured in the plane of the connection)|double
-H_b|Overall height of rectangular HSS branch member measured in the plane of the connection |double
-H_bi|Overall depth of the overlapping branch  |double
-H_t|Overall depth of square or rectangular HSS|double
-H_ub|Required shear force on the gusset-to-beam connection|double
-H_ubc|Required axia force on the beam-column connection|double
-H_uc|Required axial force on the gusset-to-column connection|double
-I|Moment of inertia in the plane of bending|double
-I_c|Moment of inertia of the concrete section about the elastic neutral axis of the composite section |double
-I_d|Moment of inertia of the steel deck supported on secondary members|double
-I_LB|Lower-bound moment of inertia for composite beam|double
-I_p|Moment of inertia of primary members  |double
-I_s|Moment of inertia of steel shape about the elastic neutral axis of the composite section |double
-I_sec|Moment of inertia of secondary members  |double
-I_sr|Moment of inertia of reinforcing bars about the elastic neutral axis of the composite section |double
-I_st|Moment of inertia of transverse stiffeners about an axis in the web center for stiffener pairs or about the face in contact with the web plate for single stiffeners |double
-I_st1|Minimum moment of inertia of transverse stiffeners required for development of the web shear buckling resistance in Section G2.2 |double
-I_st2|Minimum moment of inertia of transverse stiffeners required for development of the full web shear buckling plus the web tension field resistance  |double
-I_x|Moment of inertia about the principal x-axis|double
-I_y|Moment of inertia about the principal y-axis |double
-I_yc|Moment of inertia of the compression flange about the y-axis |double
-I_yo|Out-of-plane moment of inertia |double
-I_z|Minor principal axis moment of inertia |double
-InteractionRatio|Interaction ratio|double
-J|Torsional constant  (Torsional moment of inertia)|double
-K|Effective length factor|double
-K_1|Effective length factor in the plane of bending calculated based on the assumption of no lateral translation at the member ends set equal to 1.0 unless analysis justifies a smaller value |double
-K_x|Effective length factor for flexural buckling about x-axis|double
-K_y|Effective length factor for flexural buckling about y-axis|double
-K_z|Effective length factor for torsional buckling|double
-KL|Effective length of element in compression|double
-KL_gusset|Effective length of gusset plate|double
-KL_r_max|Maximum slenderness ratio|double
-L|Length of member length of span or unbraced length of member   |double
-L_angle|Length of clip angle|double
-L_b|Length between points that are either braced against lateral displacement of compression flange or braced against twist of the cross section  |double
-L_b_flange|Largest laterally unbraced lengthalong either flange at the point of load|double
-L_bm|Span length of beam|double
-L_center|Beam spacing  measured normal to beam span|double
-L_centerLeft|Beam spacing  measured normal to beam span (left side of beam)|double
-L_centerRight|Beam spacing  measured normal to beam span (right side of beam)|double
-L_edge|Distance between slab edges measured normal to beam span|double
-L_edgeLeft|Distance between slab edges measured normal to beam span (left side of beam)|double
-L_edgeRight|Distance between slab edges measured normal to beam span (right side of beam)|double
-L_eh|Horizontal edge distance for bolts|double
-L_ehBm|Horizontal edge distance for bolts in connected beam|double
-L_ehPl|Horizontal edge distance for bolts in connected plate|double
-L_ex|Effective unbraced length (KL) for major-axis compression buckling|double
-L_ey|Effective unbraced length (KL) for minor-axis compression buckling|double
-L_ez|Effective unbraced length (KL) for torsional compression buckling|double
-L_m|Limiting laterally unbraced length for eligibility for moment redistribution in beams |double
-L_p|Limiting laterally unbraced length for the limit state of yielding |double
-L_p|Length of primary members |double
-L_pd|Limiting laterally unbraced length for plastic analysis|double
-L_r|Limiting laterally unbraced length for the limit state of inelastic lateral-torsional buckling  |double
-L_s|Length of secondary members |double
-L_v|Distance from maximum to zero shear force  |double
-M_1|Effective moment at the end of the unbraced length opposite from M2|double
-M_1unbr|Smaller moment at end of unbraced length|double
-M_2unbr|Larger moment at end of unbraced length|double
-M_A|Absolute value of moment at quarter point of the unbraced segment|double
-M_B|Absolute value of moment at centerline of the unbraced segment |double
-M_b|required moment on the gusset-to-beam connection|double
-M_C|Absolute value of moment at three-quarter point of the unbraced segment|double
-M_c|required moment on the gusset-to-column connection|double
-M_cx|Available flexural strength with respect to axis x|double
-M_cx|Available lateral-torsional strength for strong axis flexure|double
-M_cxf|Available flexural strength about the x-axis for the limit state of tensile rupture of the flange|double
-M_cy|Available flexural strength with respect to axis y|double
-M_d|Distortional moment at gusset connection|double
-M_e|Elastic lateral-torsional buckling moment |double
-M_lt|First-order moment due to lateral translation of the structure only |double
-M_max|Absolute value of maximum moment in the unbraced segment |double
-M_mid|Moment at the middle of the unbraced length |double
-M_n|Nominal flexural strength |double
-M_nt|First-order moment with the structure restrained against lateral translation |double
-M_p|Plastic bending moment|double
-M_p|Moment corresponding to plastic stress distribution over the composite cross section|double
-M_r|Required second-order flexural strength|double
-M_r|Required flexural strength|double
-M_rb|Required bracing moment|double
-M_rx|Required flexural strength |double
-M_rx|Required flexural strength at the location of the bolt holes; positive for tension in the flange under consideration negative for compression|double
-M_ry|Required flexural strength |double
-M_tu|Stabilized extended shear tab design moment|double
-M_u|Required flexural strength|double
-M_ub|Moment at gusset-to-beam interface|double
-M_uc|Moment at gusset-to-column interface|double
-M_ux|Required flexural strength with respect to x-axis|double
-M_uy|Required flexural strength with respect to x-axis|double
-M_y|Moment at yielding of the extreme fiber |double
-M_y|Yield moment about the axis of bending|double
-M_yc|Moment at yielding of the extreme fiber in the compression flange |double
-M_yt|Moment at yielding of the extreme fiber in the tension flange |double
-Mr_ip|Required in-plane flexural strength in branch |double
-Mr_op|Required out-of-plane flexural strength in branch|double
-N_anchors|Number of shear anchors along full length of element|double
-N_BoltRowParallel|Number of bolt rows parallel  to direction of load|double
-N_BoltRowPerpendicular|Number of bolt columns perpendicular to direction of load|double
-N_bp|Base plate width (for I-shaped column measured parallel to the strong-axis of the shape)|double
-N_cols|Number of bolt columns in bolt groups|double
-N_i|Notional load applied at level i |double
-N_rows|Number of bolt rows in bolt groups|double
-N_saRib|Number of steel headed stud anchors occupying the same decking rib|double
-NumberShearPlanes|Number of shear planes|double
-O_v|Overlap connection coefficient|double
-OD|Outside diameter of round HSS or pipe|double
-P_c|Available axial strength |double
-P_cy|Available compressive strength out of the plane of bending|double
-P_e|Elastic critical buckling load |double
-P_e1|Elastic critical buckling strength of the member in the plane of bending  |double
-P_ey|Elastic critical buckling load for buckling about the weak axis |double
-P_lt|First-order axial force due to lateral translation of the structure only |double
-P_mf|Total vertical load in columns in the story that are part of moment frames if any in the direction of translation being considered |double
-P_n|Nominal axial strength  |double
-P_no|Nominal compressive strength of zero length doubly symmetric axially loaded composite member  |double
-P_nt|First-order axial force using  load combinations with the structure restrained against lateral translation  |double
-P_p|Nominal bearing strength  |double
-P_r|Required axial strength|double
-P_r|Required axial strength of the member at the location of the bolt holes; positive in tension negative in compression  |double
-P_r|Required external force applied to the composite member |double
-P_rb|Required brace strength using load combinations |double
-P_ro|Required axial strength in chord at a joint on the side of joint with lower compression stress  |double
-P_story|Total vertical load supported by the story using  load combinations as applicable including loads in columns that are not part of the lateral force resisting system  |double
-P_u|Required axial strength|double
-P_uBrace|Required axial strength of brace. Note: brace force sign is significant for certain brace configurations. Positive sign indicates tension in the brace.|
-P_uSeat|Ultimate force on seated connection|double
-P_y|Axial yield strength  |double
-Pe_story|Elastic critical buckling strength for the story in the direction of translation being considered  |double
-phiP_p|Bearing strength  |double
-Q|Net reduction factor accounting for all slender compression elements|double
-Q_a|Reduction factor for slender stiffened elements|double
-Q_ct|Available tensile strength |double
-Q_cv|Available shear strength |double
-Q_f|Chord-stress interaction parameter |double
-Q_fl|Statical moment for a point in the flange directly above the vertical edge of the web|double
-Q_n|Nominal strength of one steel headed stud or steel channel anchor |double
-Q_nt|Nominal tensile strength of steel headed stud anchor |double
-Q_nv|Nominal shear strength of steel headed stud anchor |double
-Q_rt|Required tensile strength  |double
-Q_rv|Required shear strength  |double
-Q_s|Reduction factor for slender unstiffened elements|double
-Q_w|Statical moment for a point at mid-depth of the cross section|double
-R|Radius of joint surface  |double
-R_beam|Beam reaction (from gravity and other loads on beam outside of bracing connection). Positive down.|double
-R_FIL|Reduction factor for joints using a pair of transverse fillet welds only|double
-R_g|Coefficient to account for group effect  |double
-R_M|Coefficient to account for influence of P-delta on P-Delta |double
-R_n|Nominal strength |double
-R_n_slip|Nominal slip resistance |double
-R_nt|Bolt tensile resistance|double
-R_nv|Bolt shear resistance|double
-R_nwl|Total nominal strength of longitudinally loaded fillet welds|double
-R_nwt|Total nominal strength of transversely loaded fillet welds|double
-R_nx|Horizontal component of the nominal strength of a weld group |double
-R_ny|Vertical component of the nominal strength of a weld group |double
-R_p|Position effect factor for shear anchors  |double
-R_pc|Web plastification factor|double
-R_pg|Bending strength reduction factor|double
-R_PJP|Reduction factor for reinforced or nonreinforced transverse partial-joint-penetration (PJP) groove welds |double
-R_pt|Web plastification factor corresponding to the tension flange yielding limit state |double
-R_u|Required strength|double
-S|Elastic section modulus |double
-S_c|Elastic section modulus to the toe in compression relative to the axis of bending . |double
-S_e|Effective section modulus about major axis |double
-S_g|Elastic section modulus of gross section |double
-S_ip|Effective elastic section modulus of welds for in-plane bending |double
-S_min|Lowest elastic section modulus relative to the axis of bending |double
-S_net|Net-section elastic section modulus|double
-S_op|Effective elastic section modulus of welds for out-of-plane bending |double
-S_w1|Warping statical moment at point 1 on cross section|double
-S_w2|Warping statical moment at point 2 on cross section|double
-S_w3|Warping statical moment at point 3 on cross section|double
-S_x|Elastic section modulus taken about the x-axis |double
-S_xc|Elastic section modulus referred to compression flange|double
-S_xt|Elastic section modulus referred to tension flange|double
-S_y|Elastic section modulus taken about the y-axis. For a channel the minimum section modulus |double
-SumQ_n|Sum of the nominal strengths of steel anchors between the point of maximum positive moment and the point of zero moment to either side|double
-T_b|Minimum fastener tension|double
-T_bolt|Bolt tension|double
-T_c|Available torsional strength|double
-T_n|Nominal torsional strength|double
-T_r|Required torsional strength|double
-T_u|Required tension strength|double
-T_uAnchor|Required tension strength in single anchor|double
-T_uTorsion|Required torsional strength|double
-U|Shear lag factor |double
-U_bs|Reduction coefficient used in calculating block shear rupture strength |double
-U_Hss|Utilization ratio|double
-U_p|Stress index for primary members|double
-U_s|Stress index for secondary members|double
-V_c|Available shear strength |double
-V_c1|Smaller of the available shear strengths in the adjacent web panels with Vn as defined in Section G2.1 |double
-V_c2|Smaller of the available shear strengths in the adjacent web panels with Vn as defined in Section G3.2  |double
-V_n|Nominal shear strength |double
-V_prime|Nominal shear force between the steel beam and the concrete slab transferred by steel anchors |double
-V_r_prime|Required longitudinal shear force to be transferred to the steel or concrete |double
-V_u|Required shear strength|double
-V_ub|Required axial force on the gusset-to-beam connection|double
-V_ubc|Required shear force on the beam-column connection|double
-V_uc|Required shear force on the gusset-to-column connection|double
-V_ur|Required shear strength (vectorial addition of weak and strong axis shear)|double
-V_ux|Required shear strength with respect to x-axis|double
-V_uy|Required shear strength with respect to x-axis|double
-W_no|Normalized warping function|double
-Welds|Group of welds|double
-Y_i|Factored gravity load applied at level i|double
-Z|Plastic section modulus about the axis of bending |double
-Z_b|Plastic section modulus of branch about the axis of bending |double
-Z_beam|Plastic section modulus of beam|double
-Z_column|Plastic section modulus of column|double
-Z_net|Plastic section modulus for net section|double
-Z_x|Plastic section modulus about the x-axis |double
-Z_y|Plastic section modulus about the y-axis |double
-a|Shortest distance from edge of pin hole to edge of member measured parallel to the direction of force |double
-a|Half the length of the nonwelded root face in the direction of the thickness of the tension-loaded plate  |double
-a_bolts|Distance from support to first line of bolts|double
-a_c|Distance between connectors |double
-a_edge|Distance from edge of flange or leg of tensile element to bolt centerline, for prying action calculation|double
-a_prime|Weld length along both edges of the cover plate termination to the beam or girder |double
-a_s|Clear distance between transverse stiffeners  |double
-a_seat|Vertical dimension (height) of stiffened seat|double
-a_w|Ratio of two times the web area in compression due to application of major axis bending moment alone to the area of the compression flange components |double
-b|Width of stiffened or unstiffened compression element|double
-b_cf|Width of column flange |double
-b_con|Connection width|double
-b_e|Reduced effective width |double
-b_e|Effective edge distance for calculation of tensile rupture strength of pin-connected member  |double
-b_eff|Effective width of concrete slab in composite beam design|double
-b_effPlate|Effective width of base plate (per anchor) resiting flexure from anchor tension.|double
-b_eoi|Effective width of the branch face welded to the chord  |double
-b_eov|Effective width of the branch face welded to the overlapped brace|double
-b_f|Width of flange |double
-b_fc|Width of compression flange  |double
-b_ft|Width of tension flange  |double
-b_hole|Bolt hole width (long dimension)|double
-b_l|Length of longer leg of angle |double
-b_plate|Plate width|double
-b_s|Length of shorter leg of angle  |double
-b_s|Stiffener width for one-sided stiffeners  |double
-b_seat|Horizontal dimension of stiffened seat|double
-b_stem|Distance from tensile element to bolt centerline, for prying action calculation taken as distance to face of stem for tee and to centerline of leg for angle|double
-b_Whitmore|Whitmore section width|double
-c|Beam cope length|double
-c_Gusset|Shortest distance between closest bolt and beam flange|double
-d|Full nominal depth of the section   |double
-d_b|Nominal fastener diameter|double
-d_beam|Depth of the beam|
-d_c|Depth of column |double
-d_cope|Depth of coping|double
-d_hole|Bolt hole diameter|double
-d_pl|Depth of plate|double
-d_sa|Headed anchor diameter|double
-e|Eccentricity in a truss connection positive being away from the branches |double
-e_1|Eccentricity of seated connection, defined as distance from load to face of support|double
-e_angle|Weld eccentricity defined as width of leg, welded to support|double
-e_conn|Eccentricity from support to bolt group centroid|double
-e_group|Connection bolt or weld group eccentricity|double
-e_mid_ht|Distance from the edge of steel headed stud anchor shank to the steel deck web |double
-e_o|Horizontal distance from designated member edge to member shear center|double
-f|Design axial stress|double
-f_anchor|Distance from column centerline to the plane of tension anchors|double
-f_o|Stress due to dead  and rainwater load|double
-f_ra|Required axial stress at the point of consideration using  load combinations  |double
-f_rbx|Required flexural stress at the point of consideration using  load combinations x-axis |double
-f_rby|Required flexural stress at the point of consideration using  load combinations y-axis |double
-f_rbz|Required flexural stress at the point of consideration using  load combinations |double
-f_rv|Required shear stress using  load combinations |double
-fc_prime|Specified compressive strength of concrete  |double
-fc_prime_T|Compressive strength of concrete at elevated temperature|double
-g|Transverse center-to-center spacing (gage) between fastener gage lines  |double
-h|Width of stiffened  element |double
-h_c|Twice the distance from the center of gravity to the following: the inside face of the compression flange less the fillet or corner radius (for rolled shapes); the nearest line of fasteners at the compression flange or the inside faces of the compression flange when welds are used (for built-up sections) |double
-h_o|Distance between the flange centroids |double
-h_p|Twice the distance from the plastic neutral axis to the nearest line of fasteners at the compression flange or the inside face of the compression flange when welds are used  |double
-h_r|Nominal height of rib  |double
-h_rib|Depth of ribs for corrugated metal deck|double
-h_solid|Depth of solid portion of concrete slab on metal deck (fill above deck)|double
-h_web|Clear distance between flanges less the fillet or corner radius for rolled shapes|double
-k|Distance from outer face of flange to the web toe of fillet |double
-k_c|Coefficient for slender unstiffened elements|double
-k_sc|Slip-critical combined tension and shear coefficient |double
-k_v|Web plate shear buckling coefficient  |double
-l|Length of connection or weld  |double
-l_1|Gusset plate distance from beam to nearest row of bolts|double
-l_2|Gusset plate distance from column to nearest row of bolts|double
-l_b|Length of bearing  |double
-l_BoltCenter|Bolt centerline spacing|double
-l_BoltEdge|Distance from bolt centerline to connected material edge|double
-l_c|Clear distance in the direction of the force between the edge of the hole and the edge of the adjacent hole or edge of the material |double
-l_ca|Length of channel anchor  |double
-l_cCenter|Bolt clear centerline spacing|double
-l_cEdge|Clear distance from bolt centerline to connected material edge|double
-l_e|Total effective weld length of groove and fillet welds to rectangular HSS for weld strength calculations  |double
-l_edge|Edge distance|double
-l_edgeBottom|Edge distance from bolt centerline to plate bottom|double
-l_edgeParallel|Edge distance measured parallel to direction of load|double
-l_edgePerpendicular|Edge distance measured perpendicular to direction of load|double
-l_edgeTop|Edge distance from bolt centerline to plate top|double
-l_eff|Effective weld length|double
-l_longit|Length of longitudinally loaded welds|double
-l_ov|Overlap length measured along the connecting face of the chord beneath the two branches  |double
-l_p|Projected length of the overlapping branch on the chord  |double
-l_transv|Length of transversely loaded welds|double
-l_weld|Weld length|double
-l_Weld_horizontal|Weld group horizontal dimension |double
-l_Weld_vertical|Weld group vertical dimension |double
-n_|Number of nodal braced points within the span|double
-n_b|Number of bolts carrying the applied tension|double
-n_s|Number of slip planes required to permit the connection to slip |double
-n_SR|Number of stress range fluctuations in design life |double
-p|Pitch|double
-p_h|Horizontal bolt spacing|double
-p_i|Ratio of element i deformation to its deformation at maximum stress |double
-p_parallel|Bolt spacing in the direction of load|double
-p_perpendicular|Bolt spacing perpendicular to the direction of load|double
-p_v|Vertical bolt spacing|double
-phiM_n|Moment strength|double
-phiM_nx|Moment strength with respect to section x-axis|double
-phiM_ny|Moment strength with respect to section y-axis|double
-phiN_n|Element axial strength|double
-phiP_n|Compressive strength|double
-phiP_p|Design bearing strength|double
-phiR_n|Strength of member or connection|double
-phiR_nFirstRow|Bolt bearing strength for first row of bolts|double
-phiR_nInnerRow|Bolt bearing strength for inner row of bolts|double
-phiR_nModified|Modified shear strength of bolt subjected to tension|double
-phiR_nt|Connection tensile strength|double
-phiR_nt_modified|Nominal tensile stress modified to include the effects of shear stress |double
-phiR_nv|Connection shear strength|double
-phiR_nWeld|Fill weld strength for one leg of weld|double
-phiT_n|Tensile strength|double
-phiT_nTorsion|Torsional strength|double
-phiV_n|Shear strength|
-phiV_nx|Shear strength with respect to section y-axis|double
-phiV_ny|Shear strength with respect to section x-axis|double
-phiV_rn|Shear strength resultant|double
-r|Radius of gyration  |double
-r_cr|Distance from instantaneous center of rotation to weld element with minimum Delta u/ri ratio |double
-r_i|Minimum radius of gyration of individual component  |double
-r_i|Distance from instantaneous center of rotation to ith weld element|double
-r_o|Polar radius of gyration about the shear center  |double
-r_t|Radius of gyration of the flange components in flexural compression plus one-third of the web area in compression due to application of major axis bending moment alone |double
-r_ts|Effective radius of gyration |double
-r_x|Radius of gyration about the x-axis |double
-r_x|Radius of gyration about the geometric axis parallel to the connected leg  |double
-r_y|Radius of gyration about y-axis |double
-r_z|Radius of gyration about the minor principal axis |double
-s|Longitudinal center-to-center spacing (pitch) of any two consecutive holes |double
-t|Thickness of element plate or element wall |double
-t_b|Design wall thickness of HSS branch member |double
-t_bi|Thickness of overlapping branch |double
-t_bj|Thickness of overlapped branch  |double
-t_cf|Thickness of column flange  |double
-t_des|HSS and pipe design wall thickness|double
-t_f|Thickness of flange  |double
-t_fc|Thickness of compression flange |double
-t_g|Gusset plate thickness|double
-t_max|Maximum plate thickness|double
-t_min|Minimum thickness of connection material|double
-t_nom|HSS and pipe nominal wall thickness|double
-t_p|Thickness of plate  |double
-t_st|Thickness of web stiffener  |double
-t_w|Thickness of web |double
-t_weld|Weld throat thickness|double
-theta|Angle of loading for eccentric bolt or weld group|double
-w|Width of plate|double
-w_c|Weight of concrete per unit volume (pcf)|double
-w_r|Average width of concrete rib or haunch |double
-w_weld|Size of weld leg|double
-x|Eccentricity of connection  |double
-x_anchor|Distance from anchor centerline to plate face, flange face or web face|double
-x_bar|Element eccentricity|
-x_brace|Eccentricity along x-axis for specified work point, measured from column flange-to-gusset interface (positive for offset towards column centerline)|double
-x_e|Horizontal distance from designated member edge to member elastic centroidal axis|double
-x_i|x component of ri|double
-x_o|Coordinate of the shear center with respect to the centroid |double
-x_p|Horizontal distance from designated member edge  to member plastic neutral axis|double
-y_brace|Eccentricity along y-axis for specified work point, measured from top of beam flange (positive for vertical offset down)|double
-y_e|Vertical distance from designated member edge to member elastic centroidal axis|double
-y_o|Coordinate of the shear center with respect to the centroid |double
-y_p|Vertical distance from designated member edge to member plastic neutral axis|double
-yi|y component of ri|double
-alpha|Distance from the face of the column flange or web to the ideal centroid of the gusset-to-beam connection|double
-beta|Distance from the face of the beam flange to the ideal centroid of the gusset-to-column connection|double
-alpha_bar|Distance from the face of the column flange or web to the actual centroid of the gusset-to-beam connection|double
-beta_bar|Distance from the face of the beam flange to the actual centroid of the gusset-to-column connection|double
-beta_br|Required brace stiffness|double
-beta_eff|Effective width ratio; the sum of the perimeters of the two branch members in a K-connection divided by eight times the chord width |double
-beta_eop|Effective outside punching parameter |double
-beta_Hss|Width ratio; the ratio of branch diameter to chord diameter for round HSS; the ratio of overall branch width to chord width for rectangular HSS |double
-beta_sec|Web distortional stiffness including the effect of web transverse stiffeners if any|double
-beta_T|Overall brace system stiffness |double
-beta_Tb|Required torsional stiffness for nodal bracing  |double
-beta_w|Section property for unequal leg angles positive for short legs in compression and negative for long legs in compression |double
-Delta|First-order interstory drift due to  load combinations  |double
-Delta_H|First-order interstory drift due to lateral forces |double
-Delta_i|Deformation of weld elements at intermediate stress levels linearly proportioned to the critical deformation based on distance from the instantaneous center of rotation ri  |double
-Delta_mi|Deformation of weld element at maximum stress |double
-Delta_ui|Deformation of weld element at ultimate stress (rupture) usually in element furthest from instantaneous center of rotation  |double
-epsilon_cu_T|Maximum concrete strain at elevated temperature|double
-eta|Load length parameter applicable only to rectangular HSS; the ratio of the length of contact of the branch with the chord in the plane of the connection to the chord width  |double
-gamma|Chord slenderness ratio; the ratio of one-half the diameter to the wall thickness for round HSS; the ratio of one-half the width to wall thickness for rectangular HSS  |double
-lambda|Slenderness parameter|double
-lambda_p|Limiting slenderness parameter for compact element|double
-lambda_pd|Limiting slenderness parameter for plastic design|double
-lambda_pf|Limiting slenderness parameter for compact flange|double
-lambda_pw|Limiting slenderness parameter for compact web |double
-lambda_r|Limiting slenderness parameter for noncompact element |double
-lambda_rf|Limiting slenderness parameter for noncompact flange |double
-lambda_rw|Limiting slenderness parameter for noncompact web|double
-mu|Mean slip coefficient for Class A or B surfaces as applicable or as established by tests |double
-phi|Resistance factor|double
-phi_B|Resistance factor for bearing on concrete |double
-phi_b|Resistance factor for flexure |double
-phi_c|Resistance factor for compression |double
-phi_c|Resistance factor for axially loaded composite columns|double
-phi_sf|Resistance factor for shear on the failure path  |double
-phi_T|Resistance factor for torsion |double
-phi_t|Resistance factor for tension |double
-phi_t|Resistance factor for steel headed stud anchor in tension |double
-phi_v|Resistance factor for shear |double
-phi_v|Resistance factor for steel headed stud anchor in shear |double
-phiQ_n|Strength of one steel headed stud or steel channel anchor |double
-rho_sr|Minimum reinforcement ratio for longitudinal reinforcing |double
-rho_st|The larger of Fyw/Fyst and 1.0 |double
-tau_b|Stiffness reduction parameter |double
-theta|Angle of loading measured from the weld longitudinal axis or acute angle between the branch and chord|double
-theta_i|Αngle of loading measured from the longitudinal axis of ith weld element |double
-theta_brace|Angle between the brace axis and vertical|double
-zeta|Gap ratio; the ratio of the gap between the branches of a gapped K-connection to the width of the chord for rectangular HSS|double
+<sub>BeamCopeCase</sub>|<sub>Identifies beam cope condition for stability calculations: single cope vs double cope</sub>|<sub>string</sub>
+<sub>BasePlateShapeId</sub>|<sub>Distinguishes between steel member shapes for base plate (I-shape, rectangular, circular etc)</sub>|<sub>string</sub>
+<sub>BendingAxis</sub>|<sub>Distinguishes between bending with respect to section x-axis vs x-axis</sub>|<sub>string</sub>
+<sub>BoltFayingSurfaceClass</sub>|<sub>Identifies the type of faying surface for a slip critical bolt</sub>|<sub>string</sub>
+<sub>BoltFillerCase</sub>|<sub>Distinguishes between filler cases for slip-critical bolt capacity calculations</sub>|<sub>string</sub>
+<sub>BoltHoleDeformationType</sub>|<sub>Identifies of bolt deformation is a design consideration</sub>|<sub>string</sub>
+<sub>BoltHoleType</sub>|<sub>Type of bolt hole</sub>|<sub>string</sub>
+<sub>BoltMaterialId</sub>|<sub>Bolt material specification</sub>|<sub>string</sub>
+<sub>BoltThreadCase</sub>|<sub>Identifies whether threads are included or excluded from shear planes</sub>|<sub>string</sub>
+<sub>BoltType</sub>|<sub>Distinguishes between bearing and slip-critical bolts</sub>|<sub>string</sub>
+<sub>CombinationCaseId</sub>|<sub>Defines a type of interaction equation to be used</sub>|<sub>string</sub>
+<sub>ConnectionElementFlexureGroup</sub>|<sub>Defines the type of element for flexural checks of connected element</sub>|<sub>string</sub>
+<sub>FlexuralBracingCase</sub>|<sub>Identifies the type of lateral bracing for a flexural member</sub>|<sub>string</sub>
+<sub>FlexuralCompressionLocation</sub>|<sub>Identifies whether top or bottom fiber of the section are subject to flexural compression (depending on the sign of moment)</sub>|<sub>string</sub>
+<sub>GussetPlateConfigurationCompactness</sub>|<sub>Distinguishes between compact and noncompact configuration for gusset effective length factor</sub>|<sub>string</sub>
+<sub>GussetPlateConfigurationId</sub>|<sub>Type of gusset plate configuration for calculation of effective length</sub>|<sub>string</sub>
+<sub>HeadedAnchorDeckCondition</sub>|<sub>Identifies whether deck runs parallel or perpendicular to beam or there is no deck</sub>|<sub>string</sub>
+<sub>HeadedAnchorWeldCase</sub>|<sub>Identifies the type of welding between the anchor and shape (through deck or not)</sub>|<sub>string</sub>
+<sub>LocalBucklingCaseID</sub>|<sub>Defines element case for local buckling checks</sub>|<sub>string</sub>
+<sub>LocalBucklingClassification</sub>|<sub>Defines shapes compactness for local buckling</sub>|<sub>string</sub>
+<sub>LocalBucklingClassificationFlexure</sub>|<sub>Defines shapes compactness for local buckling, for flexure</sub>|<sub>string</sub>
+<sub>LocalBucklingClassificationCompression</sub>|<sub>Defines shapes compactness for local buckling, for axial compression</sub>|<sub>string</sub>
+<sub>ShearAreaCaseId</sub>|<sub>Case selection for shear area calculations in affected elements in connections (block shear, shear yielding, shear rupture).Values are: StraightLine,TBlock,UBlock,Lblock</sub>|<sub>string</sub>
+<sub>NonCircularShearCase</sub>|<sub>Shape type for shear</sub>|<sub>string</sub>
+<sub>ShearLagCaseId</sub>|<sub>Defines the type of tension element for shear lag calculation</sub>|<sub>string</sub>
+<sub>SteelMaterialId</sub>|<sub>Steel material</sub>|<sub>string</sub>
+<sub>SteelSection</sub>|<sub>Steel section group</sub>|<sub>string</sub>
+<sub>SteelShapeGroupFlexure</sub>|<sub>Type of steel shape for flexural calculations</sub>|<sub>string</sub>
+<sub>SteelShapeId</sub>|<sub>Section name from steel shape database</sub>|<sub>string</sub>
+<sub>StressDistibutionType</sub>|<sub>Type of stress distribution in connected element</sub>|<sub>string</sub>
+<sub>WeldGroupPattern</sub>|<sub>Weld group pattern type</sub>|<sub>string</sub>
+<sub>WeldLoadTypeId</sub>|<sub>Type of load on weld  under consideration</sub>|<sub>string</sub>
+<sub>WeldType</sub>|<sub>Weld type</sub>|<sub>string</sub>
+<sub>Shape</sub>|<sub>Shape object </sub>|<sub>CustomProfile</sub>
+<sub>BasePlateShape</sub>|<sub>Base plate shape object , created from inut parameters</sub>|<sub>string</sub>
+<sub>CompressionFlangeRestrained</sub>|<sub>Identifies whether comression flange is restrained</sub>|<sub>bool</sub>
+<sub>IgnoreBaseMetalChecks</sub>|<sub>Indicates whether weld strength calculation should include base metal checks</sub>|<sub>bool</sub>
+<sub>IsCompactDoublySymmetricForFlexure</sub>|<sub>Indicates whether shape is compact for flexure and doubly symmetric</sub>|<sub>bool</sub>
+<sub>IsBoltedSplice</sub>|<sub>Identifies whether member is spliced using bolted plates</sub>|<sub>bool</sub>
+<sub>IsEndLoadedConnectionWithLengthEfect</sub>|<sub>Indicates if connection is end loaded  with a fastener pattern length greater than 38 in</sub>|<sub>bool</sub>
+<sub>IsGussetCompactConfiguration</sub>|<sub>Indicates whether gusset plate configuration is compact (per Design Guide 29 Appendix C)</sub>|<sub>bool</sub>
+<sub>IsLoadOutOfPlane</sub>|<sub>Indicates whether the load on bolt group is not in the plane of welds. In such case eccentricity is measured normal to the plane of welds.</sub>|<sub>bool</sub>
+<sub>Is_SAW_member</sub>|<sub>Indicates whether HSS is a ERW or SAW</sub>|<sub>bool</sub>
+<sub>IsTensionOrShear</sub>|<sub>Identifies whether limit state involves tension or shear (for bolt dimension calculations)</sub>|<sub>bool</sub>
+<sub>IsUnstiffenedHollowSection</sub>|<sub>Distinguishes between connections made using bolts that pass completely through an unstiffened box member or HSS and all other cases</sub>|<sub>bool</sub>
+<sub>HasHolesInTensionFlange</sub>|<sub>Identifies if member has holes in tension flange, for checking tension rupture of flange per F13</sub>|<sub>bool</sub>
+<sub>PanelDeformationConsideredInAnalysis</sub>|<sub>Identifies whether the effect of panel-zone deformation on frame stability is  considered in the analysis</sub>|<sub>bool</sub>
+<sub>IsRolledMember</sub>|<sub>Identifies if member is rolled or built up from individual plates or shapes</sub>|<sub>bool</sub>
+<sub>IsApplicable</sub>|<sub>Identifies whether the selected limit state is applicable</sub>|<sub>bool</sub>
+<sub>IsApplicableLimitState</sub>|<sub>Identifies whether the selected limit state is applicable</sub>|<sub>bool</sub>
+<sub>IncludeDistortionalMomentForces</sub>|<sub>Identifies whether distortional moment is accounted for in calculation of braced connection forces</sub>|<sub>bool</sub>
+<sub>IsPartiallyWeldedWithTransverseWelds</sub>|<sub>PartiallyWeldedWithTransverseWelds">Identifies whether this is a tension members where the tension load is transmitted only by transverse welds to some but not all of the cross-sectional elements</sub>|<sub>bool</sub>
+<sub>IsOpenOpenTensionSection</sub>|<sub>Distinguishes an open cross section (such as W, M, S, C or HP shapes, WTs, STs, and single and double angles) from closed sections (such as HSS sections, plates).</sub>|<sub>bool</sub>
+<sub>IsBoltedSplice</sub>|<sub>Identifies whether member is spliced using bolted plates</sub>|<sub>bool</sub>
+<sub>A</sub>|<sub>Cross-sectional area</sub>|<sub>double</sub>
+<sub>A_1</sub>|<sub>Loaded area of concrete</sub>|<sub>double</sub>
+<sub>A_1</sub>|<sub>Area of steel concentrically bearing on a concrete support </sub>|<sub>double</sub>
+<sub>A_2</sub>|<sub>Maximum area of the portion of the supporting surface that is geometrically similar to and concentric with the loaded area </sub>|<sub>double</sub>
+<sub>A_b</sub>|<sub>Nominal unthreaded body area of bolt or threaded part </sub>|<sub>double</sub>
+<sub>A_base</sub>|<sub>Area of base metal in a welded connection</sub>|<sub>double</sub>
+<sub>A_bi</sub>|<sub>Cross-sectional area of the overlapping branch </sub>|<sub>double</sub>
+<sub>A_bj</sub>|<sub>Cross-sectional area of the overlapped branch</sub>|<sub>double</sub>
+<sub>A_BM</sub>|<sub>Cross-sectional area of the base metal </sub>|<sub>double</sub>
+<sub>A_c</sub>|<sub>Area of concrete</sub>|<sub>double</sub>
+<sub>A_connected</sub>|<sub>Area of directly connected elements (to be used for Case 3 from AISC Table D3.1)</sub>|<sub>double</sub>
+<sub>A_e</sub>|<sub>Effective net area</sub>|<sub>double</sub>
+<sub>A_fc</sub>|<sub>Area of compression flange </sub>|<sub>double</sub>
+<sub>A_fg</sub>|<sub>Gross area of tension flange </sub>|<sub>double</sub>
+<sub>A_fn</sub>|<sub>Net area of tension flange </sub>|<sub>double</sub>
+<sub>A_ft</sub>|<sub>Area of tension flange </sub>|<sub>double</sub>
+<sub>A_g</sub>|<sub>Gross cross-sectional area of member</sub>|<sub>double</sub>
+<sub>A_gv</sub>|<sub>Gross area subject to shear</sub>|<sub>double</sub>
+<sub>A_n</sub>|<sub>Net area of member  </sub>|<sub>double</sub>
+<sub>A_nBase</sub>|<sub>Area of base metal in a welded connection</sub>|<sub>double</sub>
+<sub>A_nt</sub>|<sub>Net area subject to tension</sub>|<sub>double</sub>
+<sub>A_nTransverse</sub>|<sub>Area of elements  connected only by transverse welds (applicable only if no longitudinal welds are used)</sub>|<sub>double</sub>
+<sub>A_nv</sub>|<sub>Net area subject to shear</sub>|<sub>double</sub>
+<sub>A_pb</sub>|<sub>Projected area in bearing</sub>|<sub>double</sub>
+<sub>A_s</sub>|<sub>Cross-sectional area of steel section </sub>|<sub>double</sub>
+<sub>A_sa</sub>|<sub>Cross-sectional area of steel headed stud anchor </sub>|<sub>double</sub>
+<sub>A_sf</sub>|<sub>Area on the shear failure path </sub>|<sub>double</sub>
+<sub>A_sr</sub>|<sub>Area of continuous reinforcing bars</sub>|<sub>double</sub>
+<sub>A_t</sub>|<sub>Net area in tension</sub>|<sub>double</sub>
+<sub>A_ub</sub>|<sub>External force at braced connection</sub>|<sub>double</sub>
+<sub>A_w</sub>|<sub>Area of web the overall depth times the web thickness dtw </sub>|<sub>double</sub>
+<sub>A_wei</sub>|<sub>Effective area of weld throat of any i-th weld element</sub>|<sub>double</sub>
+<sub>A_weld</sub>|<sub>Effective area of the weld</sub>|<sub>double</sub>
+<sub>B</sub>|<sub>Overall width of rectangular steel section along face transferring load or overall width of rectangular HSS member </sub>|<sub>double</sub>
+<sub>B_1</sub>|<sub>Multiplier to account for P-delta effects</sub>|<sub>double</sub>
+<sub>B_2</sub>|<sub>Multiplier to account for P-Delta effects</sub>|<sub>double</sub>
+<sub>B_b</sub>|<sub>Overall width of rectangular HSS branch member measured 90degrees to the plane of the connection </sub>|<sub>double</sub>
+<sub>B_bi</sub>|<sub>Overall width of the overlapping branch  </sub>|<sub>double</sub>
+<sub>B_bj</sub>|<sub>Overall width of the overlapped branch </sub>|<sub>double</sub>
+<sub>B_bolt</sub>|<sub>Design bolt tension using nominal tensile strength of bolt or modified to include effects of shear stress</sub>|<sub>double</sub>
+<sub>B_bp</sub>|<sub>Base plate width (for I-shaped column measured parallel to the weak-axis of the shape)</sub>|<sub>double</sub>
+<sub>B_c</sub>|<sub>Bolt tensile strength for prying action</sub>|<sub>double</sub>
+<sub>B_p</sub>|<sub>Width of plate measured 90degrees to the plane of the connection </sub>|<sub>double</sub>
+<sub>Bolts</sub>|<sub>Collection of bolt objects </sub>|<sub>double</sub>
+<sub>C</sub>|<sub>HSS torsional constant</sub>|<sub>double</sub>
+<sub>C_2</sub>|<sub>Edge distance increment </sub>|<sub>double</sub>
+<sub>C_b</sub>|<sub>Lateral-torsional buckling modification factor for nonuniform moment diagrams </sub>|<sub>double</sub>
+<sub>C_BoltGroup</sub>|<sub>Coefficient for eccentrically loaded bolt group</sub>|<sub>double</sub>
+<sub>C_d</sub>|<sub>Coefficient accounting for increased required bracing stiffness at inflection point  </sub>|<sub>double</sub>
+<sub>C_f</sub>|<sub>Constant for the fatigue category</sub>|<sub>double</sub>
+<sub>C_m</sub>|<sub>Coefficient accounting for nonuniform moment  </sub>|<sub>double</sub>
+<sub>C_p</sub>|<sub>Ponding flexibility coefficient for primary member in a flat roof  </sub>|<sub>double</sub>
+<sub>C_prime</sub>|<sub>Coefficient for bolt group subjected to pure moment</sub>|<sub>double</sub>
+<sub>C_r</sub>|<sub>Coefficient for web sidesway buckling </sub>|<sub>double</sub>
+<sub>C_s</sub>|<sub>Ponding flexibility coefficient for secondary member in a flat roof  </sub>|<sub>double</sub>
+<sub>C_v</sub>|<sub>Web shear coefficient </sub>|<sub>double</sub>
+<sub>C_w</sub>|<sub>Warping constant</sub>|<sub>double</sub>
+<sub>C_WeldGroup</sub>|<sub>Coefficient for eccentrically loaded weld group</sub>|<sub>double</sub>
+<sub>D</sub>|<sub>Outside diameter of round HSS </sub>|<sub>double</sub>
+<sub>D_b</sub>|<sub>Outside diameter of round HSS branch member  </sub>|<sub>double</sub>
+<sub>D_u</sub>|<sub>In slip-critical connections a multiplier that reflects the ratio of the mean installed bolt pretension to the specified minimum bolt pretension  </sub>|<sub>double</sub>
+<sub>DeltaV_b</sub>|<sub>Reduction in beam shear force component of brace force (per Uniform Force Method special case 2)</sub>|<sub>double</sub>
+<sub>E</sub>|<sub>Modulus of elasticity of steel</sub>|<sub>double</sub>
+<sub>E_c</sub>|<sub>Modulus of elasticity of concrete</sub>|<sub>double</sub>
+<sub>E_c_T</sub>|<sub>Modulus of elasticity of concrete at elevated temperature </sub>|<sub>double</sub>
+<sub>E_s</sub>|<sub>Modulus of elasticity of steel</sub>|<sub>double</sub>
+<sub>E_T</sub>|<sub>Elastic modulus of elasticity of steel at elevated temperature</sub>|<sub>double</sub>
+<sub>EI_eff</sub>|<sub>Effective stiffness of composite section</sub>|<sub>double</sub>
+<sub>F_c</sub>|<sub>Available stress</sub>|<sub>double</sub>
+<sub>F_ca</sub>|<sub>Available axial stress at the point of consideration </sub>|<sub>double</sub>
+<sub>F_cbw</sub>|<sub>Available flexural stress at the point of consideration</sub>|<sub>double</sub>
+<sub>F_cbz</sub>|<sub>Available flexural stress at the point of consideration</sub>|<sub>double</sub>
+<sub>F_cr</sub>|<sub>Critical stress</sub>|<sub>double</sub>
+<sub>F_cry</sub>|<sub>Critical stress about the y-axis of symmetry </sub>|<sub>double</sub>
+<sub>F_crz</sub>|<sub>Critical torsional buckling stress </sub>|<sub>double</sub>
+<sub>F_e</sub>|<sub>Elastic buckling stress</sub>|<sub>double</sub>
+<sub>F_e_T</sub>|<sub>Critical elastic buckling stress with the elastic modulus E_T at elevated temperature</sub>|<sub>double</sub>
+<sub>F_ex</sub>|<sub>Flexural elastic buckling stress about the major principal axis </sub>|<sub>double</sub>
+<sub>F_EXX</sub>|<sub>Filler metal classification strength</sub>|<sub>double</sub>
+<sub>F_ey</sub>|<sub>Flexural elastic buckling stress about the major principal axis </sub>|<sub>double</sub>
+<sub>F_ez</sub>|<sub>Torsional elastic buckling stress</sub>|<sub>double</sub>
+<sub>F_in</sub>|<sub>Nominal bond stress</sub>|<sub>double</sub>
+<sub>F_L</sub>|<sub>Magnitude of flexural stress in compression flange at which flange local buckling or lateral-torsional buckling is influenced by yielding</sub>|<sub>double</sub>
+<sub>F_n</sub>|<sub>Nominal stress</sub>|<sub>double</sub>
+<sub>F_n</sub>|<sub>Nominal tensile stress Fnt or shear stress Fnv</sub>|<sub>double</sub>
+<sub>F_nBM</sub>|<sub>Nominal stress of the base metal</sub>|<sub>double</sub>
+<sub>F_nt</sub>|<sub>Nominal tensile stress</sub>|<sub>double</sub>
+<sub>F_nt_prime</sub>|<sub>Nominal tensile stress modified to include the effects of shear stress </sub>|<sub>double</sub>
+<sub>F_nv</sub>|<sub>Nominal shear stress</sub>|<sub>double</sub>
+<sub>F_nw</sub>|<sub>Nominal stress of the weld metal </sub>|<sub>double</sub>
+<sub>F_nw</sub>|<sub>Nominal stress of the weld metalwith no increase in strength due to directionality of load </sub>|<sub>double</sub>
+<sub>F_nwi</sub>|<sub>Nominal stress in ith weld element  </sub>|<sub>double</sub>
+<sub>F_nwix</sub>|<sub>x component of nominal stress Fnwi  </sub>|<sub>double</sub>
+<sub>F_nwiy</sub>|<sub>y component of nominal stress Fnwi  </sub>|<sub>double</sub>
+<sub>F_p_T</sub>|<sub>Proportional limit at elevated temperatures  </sub>|<sub>double</sub>
+<sub>F_SR</sub>|<sub>Allowable stress range </sub>|<sub>double</sub>
+<sub>F_TH</sub>|<sub>Threshold allowable stress range maximum stress range for indefinite design life </sub>|<sub>double</sub>
+<sub>F_u</sub>|<sub>Specified minimum tensile strength  </sub>|<sub>double</sub>
+<sub>F_u_T</sub>|<sub>Minimum tensile strength at elevated temperature </sub>|<sub>double</sub>
+<sub>F_y</sub>|<sub>Specified minimum yield stress</sub>|<sub>double</sub>
+<sub>F_y_T</sub>|<sub>Yield stress at elevated temperature  </sub>|<sub>double</sub>
+<sub>F_yb</sub>|<sub>Specified minimum yield stress of HSS branch member material </sub>|<sub>double</sub>
+<sub>F_ybi</sub>|<sub>Specified minimum yield stress of the overlapping branch material </sub>|<sub>double</sub>
+<sub>F_ybj</sub>|<sub>Specified minimum yield stress of the overlapped branch material </sub>|<sub>double</sub>
+<sub>F_ybm</sub>|<sub>Specified minimum yield stress of beam   </sub>|<sub>double</sub>
+<sub>F_yf</sub>|<sub>Specified minimum yield stress of flange  </sub>|<sub>double</sub>
+<sub>F_yp</sub>|<sub>Specified minimum yield stress of plate   </sub>|<sub>double</sub>
+<sub>F_ysr</sub>|<sub>Specified minimum yield stress of reinforcing bars   </sub>|<sub>double</sub>
+<sub>F_yst</sub>|<sub>Specified minimum yield stress of the stiffener material </sub>|<sub>double</sub>
+<sub>F_yw</sub>|<sub>Specified minimum yield stress of the web material </sub>|<sub>double</sub>
+<sub>G</sub>|<sub>Shear modulus of elasticity of steel</sub>|<sub>double</sub>
+<sub>G_T</sub>|<sub>Shear modulus of elasticity of steel at elevated temperature </sub>|<sub>double</sub>
+<sub>H</sub>|<sub>Overall height of rectangular HSS member (for HSS connections H is measured in the plane of the connection)</sub>|<sub>double</sub>
+<sub>H_b</sub>|<sub>Overall height of rectangular HSS branch member measured in the plane of the connection </sub>|<sub>double</sub>
+<sub>H_bi</sub>|<sub>Overall depth of the overlapping branch  </sub>|<sub>double</sub>
+<sub>H_t</sub>|<sub>Overall depth of square or rectangular HSS</sub>|<sub>double</sub>
+<sub>H_ub</sub>|<sub>Required shear force on the gusset-to-beam connection</sub>|<sub>double</sub>
+<sub>H_ubc</sub>|<sub>Required axia force on the beam-column connection</sub>|<sub>double</sub>
+<sub>H_uc</sub>|<sub>Required axial force on the gusset-to-column connection</sub>|<sub>double</sub>
+<sub>I</sub>|<sub>Moment of inertia in the plane of bending</sub>|<sub>double</sub>
+<sub>I_c</sub>|<sub>Moment of inertia of the concrete section about the elastic neutral axis of the composite section </sub>|<sub>double</sub>
+<sub>I_d</sub>|<sub>Moment of inertia of the steel deck supported on secondary members</sub>|<sub>double</sub>
+<sub>I_LB</sub>|<sub>Lower-bound moment of inertia for composite beam</sub>|<sub>double</sub>
+<sub>I_p</sub>|<sub>Moment of inertia of primary members  </sub>|<sub>double</sub>
+<sub>I_s</sub>|<sub>Moment of inertia of steel shape about the elastic neutral axis of the composite section </sub>|<sub>double</sub>
+<sub>I_sec</sub>|<sub>Moment of inertia of secondary members  </sub>|<sub>double</sub>
+<sub>I_sr</sub>|<sub>Moment of inertia of reinforcing bars about the elastic neutral axis of the composite section </sub>|<sub>double</sub>
+<sub>I_st</sub>|<sub>Moment of inertia of transverse stiffeners about an axis in the web center for stiffener pairs or about the face in contact with the web plate for single stiffeners </sub>|<sub>double</sub>
+<sub>I_st1</sub>|<sub>Minimum moment of inertia of transverse stiffeners required for development of the web shear buckling resistance in Section G2.2 </sub>|<sub>double</sub>
+<sub>I_st2</sub>|<sub>Minimum moment of inertia of transverse stiffeners required for development of the full web shear buckling plus the web tension field resistance  </sub>|<sub>double</sub>
+<sub>I_x</sub>|<sub>Moment of inertia about the principal x-axis</sub>|<sub>double</sub>
+<sub>I_y</sub>|<sub>Moment of inertia about the principal y-axis </sub>|<sub>double</sub>
+<sub>I_yc</sub>|<sub>Moment of inertia of the compression flange about the y-axis </sub>|<sub>double</sub>
+<sub>I_yo</sub>|<sub>Out-of-plane moment of inertia </sub>|<sub>double</sub>
+<sub>I_z</sub>|<sub>Minor principal axis moment of inertia </sub>|<sub>double</sub>
+<sub>InteractionRatio</sub>|<sub>Interaction ratio</sub>|<sub>double</sub>
+<sub>J</sub>|<sub>Torsional constant  (Torsional moment of inertia)</sub>|<sub>double</sub>
+<sub>K</sub>|<sub>Effective length factor</sub>|<sub>double</sub>
+<sub>K_1</sub>|<sub>Effective length factor in the plane of bending calculated based on the assumption of no lateral translation at the member ends set equal to 1.0 unless analysis justifies a smaller value </sub>|<sub>double</sub>
+<sub>K_x</sub>|<sub>Effective length factor for flexural buckling about x-axis</sub>|<sub>double</sub>
+<sub>K_y</sub>|<sub>Effective length factor for flexural buckling about y-axis</sub>|<sub>double</sub>
+<sub>K_z</sub>|<sub>Effective length factor for torsional buckling</sub>|<sub>double</sub>
+<sub>KL</sub>|<sub>Effective length of element in compression</sub>|<sub>double</sub>
+<sub>KL_gusset</sub>|<sub>Effective length of gusset plate</sub>|<sub>double</sub>
+<sub>KL_r_max</sub>|<sub>Maximum slenderness ratio</sub>|<sub>double</sub>
+<sub>L</sub>|<sub>Length of member length of span or unbraced length of member   </sub>|<sub>double</sub>
+<sub>L_angle</sub>|<sub>Length of clip angle</sub>|<sub>double</sub>
+<sub>L_b</sub>|<sub>Length between points that are either braced against lateral displacement of compression flange or braced against twist of the cross section  </sub>|<sub>double</sub>
+<sub>L_b_flange</sub>|<sub>Largest laterally unbraced lengthalong either flange at the point of load</sub>|<sub>double</sub>
+<sub>L_bm</sub>|<sub>Span length of beam</sub>|<sub>double</sub>
+<sub>L_center</sub>|<sub>Beam spacing  measured normal to beam span</sub>|<sub>double</sub>
+<sub>L_centerLeft</sub>|<sub>Beam spacing  measured normal to beam span (left side of beam)</sub>|<sub>double</sub>
+<sub>L_centerRight</sub>|<sub>Beam spacing  measured normal to beam span (right side of beam)</sub>|<sub>double</sub>
+<sub>L_edge</sub>|<sub>Distance between slab edges measured normal to beam span</sub>|<sub>double</sub>
+<sub>L_edgeLeft</sub>|<sub>Distance between slab edges measured normal to beam span (left side of beam)</sub>|<sub>double</sub>
+<sub>L_edgeRight</sub>|<sub>Distance between slab edges measured normal to beam span (right side of beam)</sub>|<sub>double</sub>
+<sub>L_eh</sub>|<sub>Horizontal edge distance for bolts</sub>|<sub>double</sub>
+<sub>L_ehBm</sub>|<sub>Horizontal edge distance for bolts in connected beam</sub>|<sub>double</sub>
+<sub>L_ehPl</sub>|<sub>Horizontal edge distance for bolts in connected plate</sub>|<sub>double</sub>
+<sub>L_ex</sub>|<sub>Effective unbraced length (KL) for major-axis compression buckling</sub>|<sub>double</sub>
+<sub>L_ey</sub>|<sub>Effective unbraced length (KL) for minor-axis compression buckling</sub>|<sub>double</sub>
+<sub>L_ez</sub>|<sub>Effective unbraced length (KL) for torsional compression buckling</sub>|<sub>double</sub>
+<sub>L_m</sub>|<sub>Limiting laterally unbraced length for eligibility for moment redistribution in beams </sub>|<sub>double</sub>
+<sub>L_p</sub>|<sub>Limiting laterally unbraced length for the limit state of yielding </sub>|<sub>double</sub>
+<sub>L_p</sub>|<sub>Length of primary members </sub>|<sub>double</sub>
+<sub>L_pd</sub>|<sub>Limiting laterally unbraced length for plastic analysis</sub>|<sub>double</sub>
+<sub>L_r</sub>|<sub>Limiting laterally unbraced length for the limit state of inelastic lateral-torsional buckling  </sub>|<sub>double</sub>
+<sub>L_s</sub>|<sub>Length of secondary members </sub>|<sub>double</sub>
+<sub>L_v</sub>|<sub>Distance from maximum to zero shear force  </sub>|<sub>double</sub>
+<sub>M_1</sub>|<sub>Effective moment at the end of the unbraced length opposite from M2</sub>|<sub>double</sub>
+<sub>M_1unbr</sub>|<sub>Smaller moment at end of unbraced length</sub>|<sub>double</sub>
+<sub>M_2unbr</sub>|<sub>Larger moment at end of unbraced length</sub>|<sub>double</sub>
+<sub>M_A</sub>|<sub>Absolute value of moment at quarter point of the unbraced segment</sub>|<sub>double</sub>
+<sub>M_B</sub>|<sub>Absolute value of moment at centerline of the unbraced segment </sub>|<sub>double</sub>
+<sub>M_b</sub>|<sub>required moment on the gusset-to-beam connection</sub>|<sub>double</sub>
+<sub>M_C</sub>|<sub>Absolute value of moment at three-quarter point of the unbraced segment</sub>|<sub>double</sub>
+<sub>M_c</sub>|<sub>required moment on the gusset-to-column connection</sub>|<sub>double</sub>
+<sub>M_cx</sub>|<sub>Available flexural strength with respect to axis x</sub>|<sub>double</sub>
+<sub>M_cx</sub>|<sub>Available lateral-torsional strength for strong axis flexure</sub>|<sub>double</sub>
+<sub>M_cxf</sub>|<sub>Available flexural strength about the x-axis for the limit state of tensile rupture of the flange</sub>|<sub>double</sub>
+<sub>M_cy</sub>|<sub>Available flexural strength with respect to axis y</sub>|<sub>double</sub>
+<sub>M_d</sub>|<sub>Distortional moment at gusset connection</sub>|<sub>double</sub>
+<sub>M_e</sub>|<sub>Elastic lateral-torsional buckling moment </sub>|<sub>double</sub>
+<sub>M_lt</sub>|<sub>First-order moment due to lateral translation of the structure only </sub>|<sub>double</sub>
+<sub>M_max</sub>|<sub>Absolute value of maximum moment in the unbraced segment </sub>|<sub>double</sub>
+<sub>M_mid</sub>|<sub>Moment at the middle of the unbraced length </sub>|<sub>double</sub>
+<sub>M_n</sub>|<sub>Nominal flexural strength </sub>|<sub>double</sub>
+<sub>M_nt</sub>|<sub>First-order moment with the structure restrained against lateral translation </sub>|<sub>double</sub>
+<sub>M_p</sub>|<sub>Plastic bending moment</sub>|<sub>double</sub>
+<sub>M_p</sub>|<sub>Moment corresponding to plastic stress distribution over the composite cross section</sub>|<sub>double</sub>
+<sub>M_r</sub>|<sub>Required second-order flexural strength</sub>|<sub>double</sub>
+<sub>M_r</sub>|<sub>Required flexural strength</sub>|<sub>double</sub>
+<sub>M_rb</sub>|<sub>Required bracing moment</sub>|<sub>double</sub>
+<sub>M_rx</sub>|<sub>Required flexural strength </sub>|<sub>double</sub>
+<sub>M_rx</sub>|<sub>Required flexural strength at the location of the bolt holes; positive for tension in the flange under consideration negative for compression</sub>|<sub>double</sub>
+<sub>M_ry</sub>|<sub>Required flexural strength </sub>|<sub>double</sub>
+<sub>M_tu</sub>|<sub>Stabilized extended shear tab design moment</sub>|<sub>double</sub>
+<sub>M_u</sub>|<sub>Required flexural strength</sub>|<sub>double</sub>
+<sub>M_ub</sub>|<sub>Moment at gusset-to-beam interface</sub>|<sub>double</sub>
+<sub>M_uc</sub>|<sub>Moment at gusset-to-column interface</sub>|<sub>double</sub>
+<sub>M_ux</sub>|<sub>Required flexural strength with respect to x-axis</sub>|<sub>double</sub>
+<sub>M_uy</sub>|<sub>Required flexural strength with respect to x-axis</sub>|<sub>double</sub>
+<sub>M_y</sub>|<sub>Moment at yielding of the extreme fiber </sub>|<sub>double</sub>
+<sub>M_y</sub>|<sub>Yield moment about the axis of bending</sub>|<sub>double</sub>
+<sub>M_yc</sub>|<sub>Moment at yielding of the extreme fiber in the compression flange </sub>|<sub>double</sub>
+<sub>M_yt</sub>|<sub>Moment at yielding of the extreme fiber in the tension flange </sub>|<sub>double</sub>
+<sub>Mr_ip</sub>|<sub>Required in-plane flexural strength in branch </sub>|<sub>double</sub>
+<sub>Mr_op</sub>|<sub>Required out-of-plane flexural strength in branch</sub>|<sub>double</sub>
+<sub>N_anchors</sub>|<sub>Number of shear anchors along full length of element</sub>|<sub>double</sub>
+<sub>N_BoltRowParallel</sub>|<sub>Number of bolt rows parallel  to direction of load</sub>|<sub>double</sub>
+<sub>N_BoltRowPerpendicular</sub>|<sub>Number of bolt columns perpendicular to direction of load</sub>|<sub>double</sub>
+<sub>N_bp</sub>|<sub>Base plate width (for I-shaped column measured parallel to the strong-axis of the shape)</sub>|<sub>double</sub>
+<sub>N_cols</sub>|<sub>Number of bolt columns in bolt groups</sub>|<sub>double</sub>
+<sub>N_i</sub>|<sub>Notional load applied at level i </sub>|<sub>double</sub>
+<sub>N_rows</sub>|<sub>Number of bolt rows in bolt groups</sub>|<sub>double</sub>
+<sub>N_saRib</sub>|<sub>Number of steel headed stud anchors occupying the same decking rib</sub>|<sub>double</sub>
+<sub>NumberShearPlanes</sub>|<sub>Number of shear planes</sub>|<sub>double</sub>
+<sub>O_v</sub>|<sub>Overlap connection coefficient</sub>|<sub>double</sub>
+<sub>OD</sub>|<sub>Outside diameter of round HSS or pipe</sub>|<sub>double</sub>
+<sub>P_c</sub>|<sub>Available axial strength </sub>|<sub>double</sub>
+<sub>P_cy</sub>|<sub>Available compressive strength out of the plane of bending</sub>|<sub>double</sub>
+<sub>P_e</sub>|<sub>Elastic critical buckling load </sub>|<sub>double</sub>
+<sub>P_e1</sub>|<sub>Elastic critical buckling strength of the member in the plane of bending  </sub>|<sub>double</sub>
+<sub>P_ey</sub>|<sub>Elastic critical buckling load for buckling about the weak axis </sub>|<sub>double</sub>
+<sub>P_lt</sub>|<sub>First-order axial force due to lateral translation of the structure only </sub>|<sub>double</sub>
+<sub>P_mf</sub>|<sub>Total vertical load in columns in the story that are part of moment frames if any in the direction of translation being considered </sub>|<sub>double</sub>
+<sub>P_n</sub>|<sub>Nominal axial strength  </sub>|<sub>double</sub>
+<sub>P_no</sub>|<sub>Nominal compressive strength of zero length doubly symmetric axially loaded composite member  </sub>|<sub>double</sub>
+<sub>P_nt</sub>|<sub>First-order axial force using  load combinations with the structure restrained against lateral translation  </sub>|<sub>double</sub>
+<sub>P_p</sub>|<sub>Nominal bearing strength  </sub>|<sub>double</sub>
+<sub>P_r</sub>|<sub>Required axial strength</sub>|<sub>double</sub>
+<sub>P_r</sub>|<sub>Required axial strength of the member at the location of the bolt holes; positive in tension negative in compression  </sub>|<sub>double</sub>
+<sub>P_r</sub>|<sub>Required external force applied to the composite member </sub>|<sub>double</sub>
+<sub>P_rb</sub>|<sub>Required brace strength using load combinations </sub>|<sub>double</sub>
+<sub>P_ro</sub>|<sub>Required axial strength in chord at a joint on the side of joint with lower compression stress  </sub>|<sub>double</sub>
+<sub>P_story</sub>|<sub>Total vertical load supported by the story using  load combinations as applicable including loads in columns that are not part of the lateral force resisting system  </sub>|<sub>double</sub>
+<sub>P_u</sub>|<sub>Required axial strength</sub>|<sub>double</sub>
+<sub>P_uBrace</sub>|<sub>Required axial strength of brace. Note: brace force sign is significant for certain brace configurations. Positive sign indicates tension in the brace.</sub>|<sub></sub>
+<sub>P_uSeat</sub>|<sub>Ultimate force on seated connection</sub>|<sub>double</sub>
+<sub>P_y</sub>|<sub>Axial yield strength  </sub>|<sub>double</sub>
+<sub>Pe_story</sub>|<sub>Elastic critical buckling strength for the story in the direction of translation being considered  </sub>|<sub>double</sub>
+<sub>phiP_p</sub>|<sub>Bearing strength  </sub>|<sub>double</sub>
+<sub>Q</sub>|<sub>Net reduction factor accounting for all slender compression elements</sub>|<sub>double</sub>
+<sub>Q_a</sub>|<sub>Reduction factor for slender stiffened elements</sub>|<sub>double</sub>
+<sub>Q_ct</sub>|<sub>Available tensile strength </sub>|<sub>double</sub>
+<sub>Q_cv</sub>|<sub>Available shear strength </sub>|<sub>double</sub>
+<sub>Q_f</sub>|<sub>Chord-stress interaction parameter </sub>|<sub>double</sub>
+<sub>Q_fl</sub>|<sub>Statical moment for a point in the flange directly above the vertical edge of the web</sub>|<sub>double</sub>
+<sub>Q_n</sub>|<sub>Nominal strength of one steel headed stud or steel channel anchor </sub>|<sub>double</sub>
+<sub>Q_nt</sub>|<sub>Nominal tensile strength of steel headed stud anchor </sub>|<sub>double</sub>
+<sub>Q_nv</sub>|<sub>Nominal shear strength of steel headed stud anchor </sub>|<sub>double</sub>
+<sub>Q_rt</sub>|<sub>Required tensile strength  </sub>|<sub>double</sub>
+<sub>Q_rv</sub>|<sub>Required shear strength  </sub>|<sub>double</sub>
+<sub>Q_s</sub>|<sub>Reduction factor for slender unstiffened elements</sub>|<sub>double</sub>
+<sub>Q_w</sub>|<sub>Statical moment for a point at mid-depth of the cross section</sub>|<sub>double</sub>
+<sub>R</sub>|<sub>Radius of joint surface  </sub>|<sub>double</sub>
+<sub>R_beam</sub>|<sub>Beam reaction (from gravity and other loads on beam outside of bracing connection). Positive down.</sub>|<sub>double</sub>
+<sub>R_FIL</sub>|<sub>Reduction factor for joints using a pair of transverse fillet welds only</sub>|<sub>double</sub>
+<sub>R_g</sub>|<sub>Coefficient to account for group effect  </sub>|<sub>double</sub>
+<sub>R_M</sub>|<sub>Coefficient to account for influence of P-delta on P-Delta </sub>|<sub>double</sub>
+<sub>R_n</sub>|<sub>Nominal strength </sub>|<sub>double</sub>
+<sub>R_n_slip</sub>|<sub>Nominal slip resistance </sub>|<sub>double</sub>
+<sub>R_nt</sub>|<sub>Bolt tensile resistance</sub>|<sub>double</sub>
+<sub>R_nv</sub>|<sub>Bolt shear resistance</sub>|<sub>double</sub>
+<sub>R_nwl</sub>|<sub>Total nominal strength of longitudinally loaded fillet welds</sub>|<sub>double</sub>
+<sub>R_nwt</sub>|<sub>Total nominal strength of transversely loaded fillet welds</sub>|<sub>double</sub>
+<sub>R_nx</sub>|<sub>Horizontal component of the nominal strength of a weld group </sub>|<sub>double</sub>
+<sub>R_ny</sub>|<sub>Vertical component of the nominal strength of a weld group </sub>|<sub>double</sub>
+<sub>R_p</sub>|<sub>Position effect factor for shear anchors  </sub>|<sub>double</sub>
+<sub>R_pc</sub>|<sub>Web plastification factor</sub>|<sub>double</sub>
+<sub>R_pg</sub>|<sub>Bending strength reduction factor</sub>|<sub>double</sub>
+<sub>R_PJP</sub>|<sub>Reduction factor for reinforced or nonreinforced transverse partial-joint-penetration (PJP) groove welds </sub>|<sub>double</sub>
+<sub>R_pt</sub>|<sub>Web plastification factor corresponding to the tension flange yielding limit state </sub>|<sub>double</sub>
+<sub>R_u</sub>|<sub>Required strength</sub>|<sub>double</sub>
+<sub>S</sub>|<sub>Elastic section modulus </sub>|<sub>double</sub>
+<sub>S_c</sub>|<sub>Elastic section modulus to the toe in compression relative to the axis of bending . </sub>|<sub>double</sub>
+<sub>S_e</sub>|<sub>Effective section modulus about major axis </sub>|<sub>double</sub>
+<sub>S_g</sub>|<sub>Elastic section modulus of gross section </sub>|<sub>double</sub>
+<sub>S_ip</sub>|<sub>Effective elastic section modulus of welds for in-plane bending </sub>|<sub>double</sub>
+<sub>S_min</sub>|<sub>Lowest elastic section modulus relative to the axis of bending </sub>|<sub>double</sub>
+<sub>S_net</sub>|<sub>Net-section elastic section modulus</sub>|<sub>double</sub>
+<sub>S_op</sub>|<sub>Effective elastic section modulus of welds for out-of-plane bending </sub>|<sub>double</sub>
+<sub>S_w1</sub>|<sub>Warping statical moment at point 1 on cross section</sub>|<sub>double</sub>
+<sub>S_w2</sub>|<sub>Warping statical moment at point 2 on cross section</sub>|<sub>double</sub>
+<sub>S_w3</sub>|<sub>Warping statical moment at point 3 on cross section</sub>|<sub>double</sub>
+<sub>S_x</sub>|<sub>Elastic section modulus taken about the x-axis </sub>|<sub>double</sub>
+<sub>S_xc</sub>|<sub>Elastic section modulus referred to compression flange</sub>|<sub>double</sub>
+<sub>S_xt</sub>|<sub>Elastic section modulus referred to tension flange</sub>|<sub>double</sub>
+<sub>S_y</sub>|<sub>Elastic section modulus taken about the y-axis. For a channel the minimum section modulus </sub>|<sub>double</sub>
+<sub>SumQ_n</sub>|<sub>Sum of the nominal strengths of steel anchors between the point of maximum positive moment and the point of zero moment to either side</sub>|<sub>double</sub>
+<sub>T_b</sub>|<sub>Minimum fastener tension</sub>|<sub>double</sub>
+<sub>T_bolt</sub>|<sub>Bolt tension</sub>|<sub>double</sub>
+<sub>T_c</sub>|<sub>Available torsional strength</sub>|<sub>double</sub>
+<sub>T_n</sub>|<sub>Nominal torsional strength</sub>|<sub>double</sub>
+<sub>T_r</sub>|<sub>Required torsional strength</sub>|<sub>double</sub>
+<sub>T_u</sub>|<sub>Required tension strength</sub>|<sub>double</sub>
+<sub>T_uAnchor</sub>|<sub>Required tension strength in single anchor</sub>|<sub>double</sub>
+<sub>T_uTorsion</sub>|<sub>Required torsional strength</sub>|<sub>double</sub>
+<sub>U</sub>|<sub>Shear lag factor </sub>|<sub>double</sub>
+<sub>U_bs</sub>|<sub>Reduction coefficient used in calculating block shear rupture strength </sub>|<sub>double</sub>
+<sub>U_Hss</sub>|<sub>Utilization ratio</sub>|<sub>double</sub>
+<sub>U_p</sub>|<sub>Stress index for primary members</sub>|<sub>double</sub>
+<sub>U_s</sub>|<sub>Stress index for secondary members</sub>|<sub>double</sub>
+<sub>V_c</sub>|<sub>Available shear strength </sub>|<sub>double</sub>
+<sub>V_c1</sub>|<sub>Smaller of the available shear strengths in the adjacent web panels with Vn as defined in Section G2.1 </sub>|<sub>double</sub>
+<sub>V_c2</sub>|<sub>Smaller of the available shear strengths in the adjacent web panels with Vn as defined in Section G3.2  </sub>|<sub>double</sub>
+<sub>V_n</sub>|<sub>Nominal shear strength </sub>|<sub>double</sub>
+<sub>V_prime</sub>|<sub>Nominal shear force between the steel beam and the concrete slab transferred by steel anchors </sub>|<sub>double</sub>
+<sub>V_r_prime</sub>|<sub>Required longitudinal shear force to be transferred to the steel or concrete </sub>|<sub>double</sub>
+<sub>V_u</sub>|<sub>Required shear strength</sub>|<sub>double</sub>
+<sub>V_ub</sub>|<sub>Required axial force on the gusset-to-beam connection</sub>|<sub>double</sub>
+<sub>V_ubc</sub>|<sub>Required shear force on the beam-column connection</sub>|<sub>double</sub>
+<sub>V_uc</sub>|<sub>Required shear force on the gusset-to-column connection</sub>|<sub>double</sub>
+<sub>V_ur</sub>|<sub>Required shear strength (vectorial addition of weak and strong axis shear)</sub>|<sub>double</sub>
+<sub>V_ux</sub>|<sub>Required shear strength with respect to x-axis</sub>|<sub>double</sub>
+<sub>V_uy</sub>|<sub>Required shear strength with respect to x-axis</sub>|<sub>double</sub>
+<sub>W_no</sub>|<sub>Normalized warping function</sub>|<sub>double</sub>
+<sub>Welds</sub>|<sub>Group of welds</sub>|<sub>double</sub>
+<sub>Y_i</sub>|<sub>Factored gravity load applied at level i</sub>|<sub>double</sub>
+<sub>Z</sub>|<sub>Plastic section modulus about the axis of bending </sub>|<sub>double</sub>
+<sub>Z_b</sub>|<sub>Plastic section modulus of branch about the axis of bending </sub>|<sub>double</sub>
+<sub>Z_beam</sub>|<sub>Plastic section modulus of beam</sub>|<sub>double</sub>
+<sub>Z_column</sub>|<sub>Plastic section modulus of column</sub>|<sub>double</sub>
+<sub>Z_net</sub>|<sub>Plastic section modulus for net section</sub>|<sub>double</sub>
+<sub>Z_x</sub>|<sub>Plastic section modulus about the x-axis </sub>|<sub>double</sub>
+<sub>Z_y</sub>|<sub>Plastic section modulus about the y-axis </sub>|<sub>double</sub>
+<sub>a</sub>|<sub>Shortest distance from edge of pin hole to edge of member measured parallel to the direction of force </sub>|<sub>double</sub>
+<sub>a</sub>|<sub>Half the length of the nonwelded root face in the direction of the thickness of the tension-loaded plate  </sub>|<sub>double</sub>
+<sub>a_bolts</sub>|<sub>Distance from support to first line of bolts</sub>|<sub>double</sub>
+<sub>a_c</sub>|<sub>Distance between connectors </sub>|<sub>double</sub>
+<sub>a_edge</sub>|<sub>Distance from edge of flange or leg of tensile element to bolt centerline, for prying action calculation</sub>|<sub>double</sub>
+<sub>a_prime</sub>|<sub>Weld length along both edges of the cover plate termination to the beam or girder </sub>|<sub>double</sub>
+<sub>a_s</sub>|<sub>Clear distance between transverse stiffeners  </sub>|<sub>double</sub>
+<sub>a_seat</sub>|<sub>Vertical dimension (height) of stiffened seat</sub>|<sub>double</sub>
+<sub>a_w</sub>|<sub>Ratio of two times the web area in compression due to application of major axis bending moment alone to the area of the compression flange components </sub>|<sub>double</sub>
+<sub>b</sub>|<sub>Width of stiffened or unstiffened compression element</sub>|<sub>double</sub>
+<sub>b_cf</sub>|<sub>Width of column flange </sub>|<sub>double</sub>
+<sub>b_con</sub>|<sub>Connection width</sub>|<sub>double</sub>
+<sub>b_e</sub>|<sub>Reduced effective width </sub>|<sub>double</sub>
+<sub>b_e</sub>|<sub>Effective edge distance for calculation of tensile rupture strength of pin-connected member  </sub>|<sub>double</sub>
+<sub>b_eff</sub>|<sub>Effective width of concrete slab in composite beam design</sub>|<sub>double</sub>
+<sub>b_effPlate</sub>|<sub>Effective width of base plate (per anchor) resiting flexure from anchor tension.</sub>|<sub>double</sub>
+<sub>b_eoi</sub>|<sub>Effective width of the branch face welded to the chord  </sub>|<sub>double</sub>
+<sub>b_eov</sub>|<sub>Effective width of the branch face welded to the overlapped brace</sub>|<sub>double</sub>
+<sub>b_f</sub>|<sub>Width of flange </sub>|<sub>double</sub>
+<sub>b_fc</sub>|<sub>Width of compression flange  </sub>|<sub>double</sub>
+<sub>b_ft</sub>|<sub>Width of tension flange  </sub>|<sub>double</sub>
+<sub>b_hole</sub>|<sub>Bolt hole width (long dimension)</sub>|<sub>double</sub>
+<sub>b_l</sub>|<sub>Length of longer leg of angle </sub>|<sub>double</sub>
+<sub>b_plate</sub>|<sub>Plate width</sub>|<sub>double</sub>
+<sub>b_s</sub>|<sub>Length of shorter leg of angle  </sub>|<sub>double</sub>
+<sub>b_s</sub>|<sub>Stiffener width for one-sided stiffeners  </sub>|<sub>double</sub>
+<sub>b_seat</sub>|<sub>Horizontal dimension of stiffened seat</sub>|<sub>double</sub>
+<sub>b_stem</sub>|<sub>Distance from tensile element to bolt centerline, for prying action calculation taken as distance to face of stem for tee and to centerline of leg for angle</sub>|<sub>double</sub>
+<sub>b_Whitmore</sub>|<sub>Whitmore section width</sub>|<sub>double</sub>
+<sub>c</sub>|<sub>Beam cope length</sub>|<sub>double</sub>
+<sub>c_Gusset</sub>|<sub>Shortest distance between closest bolt and beam flange</sub>|<sub>double</sub>
+<sub>d</sub>|<sub>Full nominal depth of the section   </sub>|<sub>double</sub>
+<sub>d_b</sub>|<sub>Nominal fastener diameter</sub>|<sub>double</sub>
+<sub>d_beam</sub>|<sub>Depth of the beam</sub>|<sub></sub>
+<sub>d_c</sub>|<sub>Depth of column </sub>|<sub>double</sub>
+<sub>d_cope</sub>|<sub>Depth of coping</sub>|<sub>double</sub>
+<sub>d_hole</sub>|<sub>Bolt hole diameter</sub>|<sub>double</sub>
+<sub>d_pl</sub>|<sub>Depth of plate</sub>|<sub>double</sub>
+<sub>d_sa</sub>|<sub>Headed anchor diameter</sub>|<sub>double</sub>
+<sub>e</sub>|<sub>Eccentricity in a truss connection positive being away from the branches </sub>|<sub>double</sub>
+<sub>e_1</sub>|<sub>Eccentricity of seated connection, defined as distance from load to face of support</sub>|<sub>double</sub>
+<sub>e_angle</sub>|<sub>Weld eccentricity defined as width of leg, welded to support</sub>|<sub>double</sub>
+<sub>e_conn</sub>|<sub>Eccentricity from support to bolt group centroid</sub>|<sub>double</sub>
+<sub>e_group</sub>|<sub>Connection bolt or weld group eccentricity</sub>|<sub>double</sub>
+<sub>e_mid_ht</sub>|<sub>Distance from the edge of steel headed stud anchor shank to the steel deck web </sub>|<sub>double</sub>
+<sub>e_o</sub>|<sub>Horizontal distance from designated member edge to member shear center</sub>|<sub>double</sub>
+<sub>f</sub>|<sub>Design axial stress</sub>|<sub>double</sub>
+<sub>f_anchor</sub>|<sub>Distance from column centerline to the plane of tension anchors</sub>|<sub>double</sub>
+<sub>f_o</sub>|<sub>Stress due to dead  and rainwater load</sub>|<sub>double</sub>
+<sub>f_ra</sub>|<sub>Required axial stress at the point of consideration using  load combinations  </sub>|<sub>double</sub>
+<sub>f_rbx</sub>|<sub>Required flexural stress at the point of consideration using  load combinations x-axis </sub>|<sub>double</sub>
+<sub>f_rby</sub>|<sub>Required flexural stress at the point of consideration using  load combinations y-axis </sub>|<sub>double</sub>
+<sub>f_rbz</sub>|<sub>Required flexural stress at the point of consideration using  load combinations </sub>|<sub>double</sub>
+<sub>f_rv</sub>|<sub>Required shear stress using  load combinations </sub>|<sub>double</sub>
+<sub>fc_prime</sub>|<sub>Specified compressive strength of concrete  </sub>|<sub>double</sub>
+<sub>fc_prime_T</sub>|<sub>Compressive strength of concrete at elevated temperature</sub>|<sub>double</sub>
+<sub>g</sub>|<sub>Transverse center-to-center spacing (gage) between fastener gage lines  </sub>|<sub>double</sub>
+<sub>h</sub>|<sub>Width of stiffened  element </sub>|<sub>double</sub>
+<sub>h_c</sub>|<sub>Twice the distance from the center of gravity to the following: the inside face of the compression flange less the fillet or corner radius (for rolled shapes); the nearest line of fasteners at the compression flange or the inside faces of the compression flange when welds are used (for built-up sections) </sub>|<sub>double</sub>
+<sub>h_o</sub>|<sub>Distance between the flange centroids </sub>|<sub>double</sub>
+<sub>h_p</sub>|<sub>Twice the distance from the plastic neutral axis to the nearest line of fasteners at the compression flange or the inside face of the compression flange when welds are used  </sub>|<sub>double</sub>
+<sub>h_r</sub>|<sub>Nominal height of rib  </sub>|<sub>double</sub>
+<sub>h_rib</sub>|<sub>Depth of ribs for corrugated metal deck</sub>|<sub>double</sub>
+<sub>h_solid</sub>|<sub>Depth of solid portion of concrete slab on metal deck (fill above deck)</sub>|<sub>double</sub>
+<sub>h_web</sub>|<sub>Clear distance between flanges less the fillet or corner radius for rolled shapes</sub>|<sub>double</sub>
+<sub>k</sub>|<sub>Distance from outer face of flange to the web toe of fillet </sub>|<sub>double</sub>
+<sub>k_c</sub>|<sub>Coefficient for slender unstiffened elements</sub>|<sub>double</sub>
+<sub>k_sc</sub>|<sub>Slip-critical combined tension and shear coefficient </sub>|<sub>double</sub>
+<sub>k_v</sub>|<sub>Web plate shear buckling coefficient  </sub>|<sub>double</sub>
+<sub>l</sub>|<sub>Length of connection or weld  </sub>|<sub>double</sub>
+<sub>l_1</sub>|<sub>Gusset plate distance from beam to nearest row of bolts</sub>|<sub>double</sub>
+<sub>l_2</sub>|<sub>Gusset plate distance from column to nearest row of bolts</sub>|<sub>double</sub>
+<sub>l_b</sub>|<sub>Length of bearing  </sub>|<sub>double</sub>
+<sub>l_BoltCenter</sub>|<sub>Bolt centerline spacing</sub>|<sub>double</sub>
+<sub>l_BoltEdge</sub>|<sub>Distance from bolt centerline to connected material edge</sub>|<sub>double</sub>
+<sub>l_c</sub>|<sub>Clear distance in the direction of the force between the edge of the hole and the edge of the adjacent hole or edge of the material </sub>|<sub>double</sub>
+<sub>l_ca</sub>|<sub>Length of channel anchor  </sub>|<sub>double</sub>
+<sub>l_cCenter</sub>|<sub>Bolt clear centerline spacing</sub>|<sub>double</sub>
+<sub>l_cEdge</sub>|<sub>Clear distance from bolt centerline to connected material edge</sub>|<sub>double</sub>
+<sub>l_e</sub>|<sub>Total effective weld length of groove and fillet welds to rectangular HSS for weld strength calculations  </sub>|<sub>double</sub>
+<sub>l_edge</sub>|<sub>Edge distance</sub>|<sub>double</sub>
+<sub>l_edgeBottom</sub>|<sub>Edge distance from bolt centerline to plate bottom</sub>|<sub>double</sub>
+<sub>l_edgeParallel</sub>|<sub>Edge distance measured parallel to direction of load</sub>|<sub>double</sub>
+<sub>l_edgePerpendicular</sub>|<sub>Edge distance measured perpendicular to direction of load</sub>|<sub>double</sub>
+<sub>l_edgeTop</sub>|<sub>Edge distance from bolt centerline to plate top</sub>|<sub>double</sub>
+<sub>l_eff</sub>|<sub>Effective weld length</sub>|<sub>double</sub>
+<sub>l_longit</sub>|<sub>Length of longitudinally loaded welds</sub>|<sub>double</sub>
+<sub>l_ov</sub>|<sub>Overlap length measured along the connecting face of the chord beneath the two branches  </sub>|<sub>double</sub>
+<sub>l_p</sub>|<sub>Projected length of the overlapping branch on the chord  </sub>|<sub>double</sub>
+<sub>l_transv</sub>|<sub>Length of transversely loaded welds</sub>|<sub>double</sub>
+<sub>l_weld</sub>|<sub>Weld length</sub>|<sub>double</sub>
+<sub>l_Weld_horizontal</sub>|<sub>Weld group horizontal dimension </sub>|<sub>double</sub>
+<sub>l_Weld_vertical</sub>|<sub>Weld group vertical dimension </sub>|<sub>double</sub>
+<sub>n_</sub>|<sub>Number of nodal braced points within the span</sub>|<sub>double</sub>
+<sub>n_b</sub>|<sub>Number of bolts carrying the applied tension</sub>|<sub>double</sub>
+<sub>n_s</sub>|<sub>Number of slip planes required to permit the connection to slip </sub>|<sub>double</sub>
+<sub>n_SR</sub>|<sub>Number of stress range fluctuations in design life </sub>|<sub>double</sub>
+<sub>p</sub>|<sub>Pitch</sub>|<sub>double</sub>
+<sub>p_h</sub>|<sub>Horizontal bolt spacing</sub>|<sub>double</sub>
+<sub>p_i</sub>|<sub>Ratio of element i deformation to its deformation at maximum stress </sub>|<sub>double</sub>
+<sub>p_parallel</sub>|<sub>Bolt spacing in the direction of load</sub>|<sub>double</sub>
+<sub>p_perpendicular</sub>|<sub>Bolt spacing perpendicular to the direction of load</sub>|<sub>double</sub>
+<sub>p_v</sub>|<sub>Vertical bolt spacing</sub>|<sub>double</sub>
+<sub>phiM_n</sub>|<sub>Moment strength</sub>|<sub>double</sub>
+<sub>phiM_nx</sub>|<sub>Moment strength with respect to section x-axis</sub>|<sub>double</sub>
+<sub>phiM_ny</sub>|<sub>Moment strength with respect to section y-axis</sub>|<sub>double</sub>
+<sub>phiN_n</sub>|<sub>Element axial strength</sub>|<sub>double</sub>
+<sub>phiP_n</sub>|<sub>Compressive strength</sub>|<sub>double</sub>
+<sub>phiP_p</sub>|<sub>Design bearing strength</sub>|<sub>double</sub>
+<sub>phiR_n</sub>|<sub>Strength of member or connection</sub>|<sub>double</sub>
+<sub>phiR_nFirstRow</sub>|<sub>Bolt bearing strength for first row of bolts</sub>|<sub>double</sub>
+<sub>phiR_nInnerRow</sub>|<sub>Bolt bearing strength for inner row of bolts</sub>|<sub>double</sub>
+<sub>phiR_nModified</sub>|<sub>Modified shear strength of bolt subjected to tension</sub>|<sub>double</sub>
+<sub>phiR_nt</sub>|<sub>Connection tensile strength</sub>|<sub>double</sub>
+<sub>phiR_nt_modified</sub>|<sub>Nominal tensile stress modified to include the effects of shear stress </sub>|<sub>double</sub>
+<sub>phiR_nv</sub>|<sub>Connection shear strength</sub>|<sub>double</sub>
+<sub>phiR_nWeld</sub>|<sub>Fill weld strength for one leg of weld</sub>|<sub>double</sub>
+<sub>phiT_n</sub>|<sub>Tensile strength</sub>|<sub>double</sub>
+<sub>phiT_nTorsion</sub>|<sub>Torsional strength</sub>|<sub>double</sub>
+<sub>phiV_n</sub>|<sub>Shear strength</sub>|<sub></sub>
+<sub>phiV_nx</sub>|<sub>Shear strength with respect to section y-axis</sub>|<sub>double</sub>
+<sub>phiV_ny</sub>|<sub>Shear strength with respect to section x-axis</sub>|<sub>double</sub>
+<sub>phiV_rn</sub>|<sub>Shear strength resultant</sub>|<sub>double</sub>
+<sub>r</sub>|<sub>Radius of gyration  </sub>|<sub>double</sub>
+<sub>r_cr</sub>|<sub>Distance from instantaneous center of rotation to weld element with minimum Delta u/ri ratio </sub>|<sub>double</sub>
+<sub>r_i</sub>|<sub>Minimum radius of gyration of individual component  </sub>|<sub>double</sub>
+<sub>r_i</sub>|<sub>Distance from instantaneous center of rotation to ith weld element</sub>|<sub>double</sub>
+<sub>r_o</sub>|<sub>Polar radius of gyration about the shear center  </sub>|<sub>double</sub>
+<sub>r_t</sub>|<sub>Radius of gyration of the flange components in flexural compression plus one-third of the web area in compression due to application of major axis bending moment alone </sub>|<sub>double</sub>
+<sub>r_ts</sub>|<sub>Effective radius of gyration </sub>|<sub>double</sub>
+<sub>r_x</sub>|<sub>Radius of gyration about the x-axis </sub>|<sub>double</sub>
+<sub>r_x</sub>|<sub>Radius of gyration about the geometric axis parallel to the connected leg  </sub>|<sub>double</sub>
+<sub>r_y</sub>|<sub>Radius of gyration about y-axis </sub>|<sub>double</sub>
+<sub>r_z</sub>|<sub>Radius of gyration about the minor principal axis </sub>|<sub>double</sub>
+<sub>s</sub>|<sub>Longitudinal center-to-center spacing (pitch) of any two consecutive holes </sub>|<sub>double</sub>
+<sub>t</sub>|<sub>Thickness of element plate or element wall </sub>|<sub>double</sub>
+<sub>t_b</sub>|<sub>Design wall thickness of HSS branch member </sub>|<sub>double</sub>
+<sub>t_bi</sub>|<sub>Thickness of overlapping branch </sub>|<sub>double</sub>
+<sub>t_bj</sub>|<sub>Thickness of overlapped branch  </sub>|<sub>double</sub>
+<sub>t_cf</sub>|<sub>Thickness of column flange  </sub>|<sub>double</sub>
+<sub>t_des</sub>|<sub>HSS and pipe design wall thickness</sub>|<sub>double</sub>
+<sub>t_f</sub>|<sub>Thickness of flange  </sub>|<sub>double</sub>
+<sub>t_fc</sub>|<sub>Thickness of compression flange </sub>|<sub>double</sub>
+<sub>t_g</sub>|<sub>Gusset plate thickness</sub>|<sub>double</sub>
+<sub>t_max</sub>|<sub>Maximum plate thickness</sub>|<sub>double</sub>
+<sub>t_min</sub>|<sub>Minimum thickness of connection material</sub>|<sub>double</sub>
+<sub>t_nom</sub>|<sub>HSS and pipe nominal wall thickness</sub>|<sub>double</sub>
+<sub>t_p</sub>|<sub>Thickness of plate  </sub>|<sub>double</sub>
+<sub>t_st</sub>|<sub>Thickness of web stiffener  </sub>|<sub>double</sub>
+<sub>t_w</sub>|<sub>Thickness of web </sub>|<sub>double</sub>
+<sub>t_weld</sub>|<sub>Weld throat thickness</sub>|<sub>double</sub>
+<sub>theta</sub>|<sub>Angle of loading for eccentric bolt or weld group</sub>|<sub>double</sub>
+<sub>w</sub>|<sub>Width of plate</sub>|<sub>double</sub>
+<sub>w_c</sub>|<sub>Weight of concrete per unit volume (pcf)</sub>|<sub>double</sub>
+<sub>w_r</sub>|<sub>Average width of concrete rib or haunch </sub>|<sub>double</sub>
+<sub>w_weld</sub>|<sub>Size of weld leg</sub>|<sub>double</sub>
+<sub>x</sub>|<sub>Eccentricity of connection  </sub>|<sub>double</sub>
+<sub>x_anchor</sub>|<sub>Distance from anchor centerline to plate face, flange face or web face</sub>|<sub>double</sub>
+<sub>x_bar</sub>|<sub>Element eccentricity</sub>|<sub></sub>
+<sub>x_brace</sub>|<sub>Eccentricity along x-axis for specified work point, measured from column flange-to-gusset interface (positive for offset towards column centerline)</sub>|<sub>double</sub>
+<sub>x_e</sub>|<sub>Horizontal distance from designated member edge to member elastic centroidal axis</sub>|<sub>double</sub>
+<sub>x_i</sub>|<sub>x component of ri</sub>|<sub>double</sub>
+<sub>x_o</sub>|<sub>Coordinate of the shear center with respect to the centroid </sub>|<sub>double</sub>
+<sub>x_p</sub>|<sub>Horizontal distance from designated member edge  to member plastic neutral axis</sub>|<sub>double</sub>
+<sub>y_brace</sub>|<sub>Eccentricity along y-axis for specified work point, measured from top of beam flange (positive for vertical offset down)</sub>|<sub>double</sub>
+<sub>y_e</sub>|<sub>Vertical distance from designated member edge to member elastic centroidal axis</sub>|<sub>double</sub>
+<sub>y_o</sub>|<sub>Coordinate of the shear center with respect to the centroid </sub>|<sub>double</sub>
+<sub>y_p</sub>|<sub>Vertical distance from designated member edge to member plastic neutral axis</sub>|<sub>double</sub>
+<sub>yi</sub>|<sub>y component of ri</sub>|<sub>double</sub>
+<sub>alpha</sub>|<sub>Distance from the face of the column flange or web to the ideal centroid of the gusset-to-beam connection</sub>|<sub>double</sub>
+<sub>beta</sub>|<sub>Distance from the face of the beam flange to the ideal centroid of the gusset-to-column connection</sub>|<sub>double</sub>
+<sub>alpha_bar</sub>|<sub>Distance from the face of the column flange or web to the actual centroid of the gusset-to-beam connection</sub>|<sub>double</sub>
+<sub>beta_bar</sub>|<sub>Distance from the face of the beam flange to the actual centroid of the gusset-to-column connection</sub>|<sub>double</sub>
+<sub>beta_br</sub>|<sub>Required brace stiffness</sub>|<sub>double</sub>
+<sub>beta_eff</sub>|<sub>Effective width ratio; the sum of the perimeters of the two branch members in a K-connection divided by eight times the chord width </sub>|<sub>double</sub>
+<sub>beta_eop</sub>|<sub>Effective outside punching parameter </sub>|<sub>double</sub>
+<sub>beta_Hss</sub>|<sub>Width ratio; the ratio of branch diameter to chord diameter for round HSS; the ratio of overall branch width to chord width for rectangular HSS </sub>|<sub>double</sub>
+<sub>beta_sec</sub>|<sub>Web distortional stiffness including the effect of web transverse stiffeners if any</sub>|<sub>double</sub>
+<sub>beta_T</sub>|<sub>Overall brace system stiffness </sub>|<sub>double</sub>
+<sub>beta_Tb</sub>|<sub>Required torsional stiffness for nodal bracing  </sub>|<sub>double</sub>
+<sub>beta_w</sub>|<sub>Section property for unequal leg angles positive for short legs in compression and negative for long legs in compression </sub>|<sub>double</sub>
+<sub>Delta</sub>|<sub>First-order interstory drift due to  load combinations  </sub>|<sub>double</sub>
+<sub>Delta_H</sub>|<sub>First-order interstory drift due to lateral forces </sub>|<sub>double</sub>
+<sub>Delta_i</sub>|<sub>Deformation of weld elements at intermediate stress levels linearly proportioned to the critical deformation based on distance from the instantaneous center of rotation ri  </sub>|<sub>double</sub>
+<sub>Delta_mi</sub>|<sub>Deformation of weld element at maximum stress </sub>|<sub>double</sub>
+<sub>Delta_ui</sub>|<sub>Deformation of weld element at ultimate stress (rupture) usually in element furthest from instantaneous center of rotation  </sub>|<sub>double</sub>
+<sub>epsilon_cu_T</sub>|<sub>Maximum concrete strain at elevated temperature</sub>|<sub>double</sub>
+<sub>eta</sub>|<sub>Load length parameter applicable only to rectangular HSS; the ratio of the length of contact of the branch with the chord in the plane of the connection to the chord width  </sub>|<sub>double</sub>
+<sub>gamma</sub>|<sub>Chord slenderness ratio; the ratio of one-half the diameter to the wall thickness for round HSS; the ratio of one-half the width to wall thickness for rectangular HSS  </sub>|<sub>double</sub>
+<sub>lambda</sub>|<sub>Slenderness parameter</sub>|<sub>double</sub>
+<sub>lambda_p</sub>|<sub>Limiting slenderness parameter for compact element</sub>|<sub>double</sub>
+<sub>lambda_pd</sub>|<sub>Limiting slenderness parameter for plastic design</sub>|<sub>double</sub>
+<sub>lambda_pf</sub>|<sub>Limiting slenderness parameter for compact flange</sub>|<sub>double</sub>
+<sub>lambda_pw</sub>|<sub>Limiting slenderness parameter for compact web </sub>|<sub>double</sub>
+<sub>lambda_r</sub>|<sub>Limiting slenderness parameter for noncompact element </sub>|<sub>double</sub>
+<sub>lambda_rf</sub>|<sub>Limiting slenderness parameter for noncompact flange </sub>|<sub>double</sub>
+<sub>lambda_rw</sub>|<sub>Limiting slenderness parameter for noncompact web</sub>|<sub>double</sub>
+<sub>mu</sub>|<sub>Mean slip coefficient for Class A or B surfaces as applicable or as established by tests </sub>|<sub>double</sub>
+<sub>phi</sub>|<sub>Resistance factor</sub>|<sub>double</sub>
+<sub>phi_B</sub>|<sub>Resistance factor for bearing on concrete </sub>|<sub>double</sub>
+<sub>phi_b</sub>|<sub>Resistance factor for flexure </sub>|<sub>double</sub>
+<sub>phi_c</sub>|<sub>Resistance factor for compression </sub>|<sub>double</sub>
+<sub>phi_c</sub>|<sub>Resistance factor for axially loaded composite columns</sub>|<sub>double</sub>
+<sub>phi_sf</sub>|<sub>Resistance factor for shear on the failure path  </sub>|<sub>double</sub>
+<sub>phi_T</sub>|<sub>Resistance factor for torsion </sub>|<sub>double</sub>
+<sub>phi_t</sub>|<sub>Resistance factor for tension </sub>|<sub>double</sub>
+<sub>phi_t</sub>|<sub>Resistance factor for steel headed stud anchor in tension </sub>|<sub>double</sub>
+<sub>phi_v</sub>|<sub>Resistance factor for shear </sub>|<sub>double</sub>
+<sub>phi_v</sub>|<sub>Resistance factor for steel headed stud anchor in shear </sub>|<sub>double</sub>
+<sub>phiQ_n</sub>|<sub>Strength of one steel headed stud or steel channel anchor </sub>|<sub>double</sub>
+<sub>rho_sr</sub>|<sub>Minimum reinforcement ratio for longitudinal reinforcing </sub>|<sub>double</sub>
+<sub>rho_st</sub>|<sub>The larger of Fyw/Fyst and 1.0 </sub>|<sub>double</sub>
+<sub>tau_b</sub>|<sub>Stiffness reduction parameter </sub>|<sub>double</sub>
+<sub>theta</sub>|<sub>Angle of loading measured from the weld longitudinal axis or acute angle between the branch and chord</sub>|<sub>double</sub>
+<sub>theta_i</sub>|<sub>Αngle of loading measured from the longitudinal axis of ith weld element </sub>|<sub>double</sub>
+<sub>theta_brace</sub>|<sub>Angle between the brace axis and vertical</sub>|<sub>double</sub>
+<sub>zeta</sub>|<sub>Gap ratio; the ratio of the gap between the branches of a gapped K-connection to the width of the chord for rectangular HSS</sub>|<sub>double</sub>
