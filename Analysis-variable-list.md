@@ -1,0 +1,1 @@
+The following variables are used in analysis calculations:
