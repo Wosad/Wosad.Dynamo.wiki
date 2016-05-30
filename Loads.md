@@ -1,0 +1,1 @@
+Load nodes allow you to calculate loads on the structure. The code-based provisions are based on ASCE7-10 standard.
