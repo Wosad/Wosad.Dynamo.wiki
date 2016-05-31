@@ -1,4 +1,4 @@
-![]([[SteelAISC10CombinationInteractionRatioLarge.png]])
+![](SteelAISC10CombinationInteractionRatioLarge.png)
 
 
 #Interaction ratio#
