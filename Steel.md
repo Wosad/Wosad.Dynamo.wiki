@@ -9,18 +9,18 @@ Below is the list of available nodes:
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub> [[Recommended material selection |SteelMaterial]]</sub>|<sub>Selection of material and grade for structural steel</sub>|
-<sub> [[Material mechanical properties|MaterialMechanicalProperties]]</sub>|<sub>Yield and ultimate stress for slected steel material as well as modulus of elasticity and shear modulus</sub>|
+<sub> [[Recommended material selection |NodeSteelSteelMaterial]]</sub>|<sub>Selection of material and grade for structural steel</sub>|
+<sub> [[Material mechanical properties|NodeSteelMaterialMechanicalProperties]]</sub>|<sub>Yield and ultimate stress for slected steel material as well as modulus of elasticity and shear modulus</sub>|
 
 
 
 #Tension
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub> [[Tensile strength |TensileStrength]]</sub>|<sub>Member tensile strength </sub>|
-<sub> [[Shear lag case selection|ShearLagCase]]</sub>|<sub>Selection of case for calculation of shear lag factor</sub>|
-<sub> [[Shear lag factor|Shear lag factor]]</sub>|<sub>Shear lag factor</sub>|
-<sub> [[Effective net area |EffectiveNetArea]]</sub>|<sub>Effective area for tensile strength</sub>|
+<sub> [[Tensile strength |NodeSteelTensileStrength]]</sub>|<sub>Member tensile strength </sub>|
+<sub> [[Shear lag case selection|NodeSteelShearLagCase]]</sub>|<sub>Selection of case for calculation of shear lag factor</sub>|
+<sub> [[Shear lag factor|NodeSteelShearLagFactor]]</sub>|<sub>Shear lag factor</sub>|
+<sub> [[Effective net area |NodeSteelEffectiveNetArea]]</sub>|<sub>Effective area for tensile strength</sub>|
 
 #Compression
 | <sub>Node name </sub>       | <sub>Description</sub>
@@ -40,9 +40,9 @@ Below is the list of available nodes:
 <sub> [[Limiting length for flexural inelastic buckling|LimitingLengthForFlexuralInelasticBuckling]]</sub>|<sub>Limiting length for flexural inelastic buckling</sub>|
 <sub> [[Flexural lateral-torsional buckling|FlexuralLateralTorsionalBuckling]]</sub>|<sub>Flexural lateral-torsional buckling</sub>|
 <sub> [[Flexural  flange local buckling |FlexuralFlangeLocalBuckling]]</sub>|<sub>Flexural  flange local buckling </sub>|
-<sub> [[Flexural compression flange yielding |FlexuralCompressionFlangeYielding]]</sub>|<sub>Flexural compression flange yielding </sub>|
-<sub> [[Flexural tension flange yielding |FlexuralTensionFlangeYielding]]</sub>|<sub>Flexural tension flange yielding </sub>|
-<sub> [[Flexural web or wall local buckling|FlexuralWebOrWallLocalBuckling]]</sub>|<sub>Flexural web or wall local buckling</sub>|
+<sub> [[Flexural compression flange yielding |NodeSteelFlexuralCompressionFlangeYielding]]</sub>|<sub>Flexural compression flange yielding </sub>|
+<sub> [[Flexural tension flange yielding |FleNodeSteelxuralTensionFlangeYielding]]</sub>|<sub>Flexural tension flange yielding </sub>|
+<sub> [[Flexural web or wall local buckling|NodeSteelNodeSteelFlexuralWebOrWallLocalBuckling]]</sub>|<sub>Flexural web or wall local buckling</sub>|
 <sub> [[Flexural leg or stem local buckling|NodeSteelFlexuralLegOrStemLocalBuckling]]</sub>|<sub>Flexural leg or stem local buckling</sub>|
 
 #Shear
