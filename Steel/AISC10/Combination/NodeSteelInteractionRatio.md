@@ -1,4 +1,4 @@
-[[SteelIcons/Steel.AISC10.Combination.InteractionRatio.Large.png]]
+![t](SteelIcons\SteelAISC10CombinationInteractionRatioLarge.png)
 
 #Interaction ratio#
 Interaction ratio for the combination of forces
