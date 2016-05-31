@@ -1,5 +1,6 @@
-[[SteelAISC10CombinationInteractionRatioLarge.png]]
 
+
+[[https://github.com/Wosad/Wosad.Dynamo/wiki/SteelAISC10CombinationInteractionRatioLarge.png|alt=IR]]
 
 #Interaction ratio#
 Interaction ratio for the combination of forces
