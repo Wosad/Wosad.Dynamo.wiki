@@ -25,24 +25,24 @@ Below is the list of available nodes:
 #Compression
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub>FlexuralBucklingStrength</sub>|<sub>Flexural buckling strength</sub>|
-<sub>TorsionalAndFlexuralTorsionalBucklingStrength</sub>|<sub>Torsional and flexural torsional buckling strength</sub>|
+<sub>FlexuralBucklingStrength</sub>|<sub>NodeSteelFlexuralBucklingStrength</sub>|
+<sub>TorsionalAndFlexuralTorsionalBucklingStrength</sub>|<sub>NodeSteelTorsionalAndFlexuralTorsionalBuckling strength</sub>|
 
 
 #Flexure
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub> [[Buckling modification factor|BucklingModificationFactor]]</sub>|<sub>Buckling modification factor</sub>|
-<sub> [[Buckling modification factor by Beam Case Id|BucklingModificationFactorByBeamCaseId]]</sub>|<sub>Buckling modification factor</sub>|
-<sub> [[Flexural yielding|FlexuralYielding]]</sub>|<sub>Flexural yielding</sub>|
-<sub> [[Limiting length for flexural yielding|LimitingLengthForFlexuralYielding]]</sub>|<sub>Limiting length for flexural yielding</sub>|
-<sub> [[Limiting length for flexural inelastic buckling|LimitingLengthForFlexuralInelasticBuckling]]</sub>|<sub>Limiting length for flexural inelastic buckling</sub>|
-<sub> [[Flexural lateral-torsional buckling|FlexuralLateralTorsionalBuckling]]</sub>|<sub>Flexural lateral-torsional buckling</sub>|
-<sub> [[Flexural  flange local buckling |FlexuralFlangeLocalBuckling]]</sub>|<sub>Flexural  flange local buckling </sub>|
+<sub> [[Buckling modification factor|NodeSteelBucklingModificationFactor]]</sub>|<sub>Buckling modification factor</sub>|
+<sub> [[Buckling modification factor by Beam Case Id|NodeSteelBucklingModificationFactorByBeamCaseId]]</sub>|<sub>Buckling modification factor</sub>|
+<sub> [[Flexural yielding|NodeSteelFlexuralYielding]]</sub>|<sub>Flexural yielding</sub>|
+<sub> [[Limiting length for flexural yielding|NodeSteelLimitingLengthForFlexuralYielding]]</sub>|<sub>Limiting length for flexural yielding</sub>|
+<sub> [[Limiting length for flexural inelastic buckling|NodeSteelLimitingLengthForFlexuralInelasticBuckling]]</sub>|<sub>Limiting length for flexural inelastic buckling</sub>|
+<sub> [[Flexural lateral-torsional buckling|NodeSteelFlexuralLateralTorsionalBuckling]]</sub>|<sub>Flexural lateral-torsional buckling</sub>|
+<sub> [[Flexural  flange local buckling |NodeSteelFlexuralFlangeLocalBuckling]]</sub>|<sub>Flexural  flange local buckling </sub>|
 <sub> [[Flexural compression flange yielding |NodeSteelFlexuralCompressionFlangeYielding]]</sub>|<sub>Flexural compression flange yielding </sub>|
-<sub> [[Flexural tension flange yielding |FleNodeSteelxuralTensionFlangeYielding]]</sub>|<sub>Flexural tension flange yielding </sub>|
-<sub> [[Flexural web or wall local buckling|NodeSteelNodeSteelFlexuralWebOrWallLocalBuckling]]</sub>|<sub>Flexural web or wall local buckling</sub>|
+<sub> [[Flexural tension flange yielding |NodeSteelFlexuralTensionFlangeYielding]]</sub>|<sub>Flexural tension flange yielding </sub>|
+<sub> [[Flexural web or wall local buckling|NodeSteelFlexuralWebOrWallLocalBuckling]]</sub>|<sub>Flexural web or wall local buckling</sub>|
 <sub> [[Flexural leg or stem local buckling|NodeSteelFlexuralLegOrStemLocalBuckling]]</sub>|<sub>Flexural leg or stem local buckling</sub>|
 
 #Shear
