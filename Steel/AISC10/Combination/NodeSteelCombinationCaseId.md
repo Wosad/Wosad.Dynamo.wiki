@@ -1,4 +1,4 @@
-[[//images/Wosad.Steel.AISC10.Combination.CombinedForcesMemberTypeSelection.Large.png]]
+[[/images/Wosad.Steel.AISC10.Combination.CombinedForcesMemberTypeSelection.Large.png]]
 
 #Combined forces member type selection#
 Combined forces member type selection
