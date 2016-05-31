@@ -9,20 +9,19 @@ Below is the list of available nodes:
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub>Recommended material selection </sub>|<sub>Selection of material and grade for structural steel</sub>|
-<sub>Material mechanical properties</sub>|<sub>Yield and ultimate stress for slected steel material as well as modulus of elasticity and shear modulus</sub>|
+<sub> [[Recommended material selection |SteelMaterial]]</sub>|<sub>Selection of material and grade for structural steel</sub>|
+<sub> [[Material mechanical properties|MaterialMechanicalProperties]]</sub>|<sub>Yield and ultimate stress for slected steel material as well as modulus of elasticity and shear modulus</sub>|
+
 
 #Tension
-
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub>Tensile strength </sub>|<sub>Member tensile strength </sub>|
-<sub>Shear lag case selection</sub>|<sub>Selection of case for calculation of shear lag factor</sub>|
-<sub>Shear lag factor</sub>|<sub>Shear lag factor</sub>|
-<sub>Effective net area </sub>|<sub>Effective area for tensile strength</sub>|
+<sub> [[Tensile strength |TensileStrength]]</sub>|<sub>Member tensile strength </sub>|
+<sub> [[Shear lag case selection|ShearLagCase]]</sub>|<sub>Selection of case for calculation of shear lag factor</sub>|
+<sub> [[Shear lag factor|Shear lag factor]]</sub>|<sub>Shear lag factor</sub>|
+<sub> [[Effective net area |EffectiveNetArea]]</sub>|<sub>Effective area for tensile strength</sub>|
 
 #Compression
-
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
 <sub>FlexuralBucklingStrength</sub>|<sub>Flexural buckling strength</sub>|
@@ -33,131 +32,131 @@ Below is the list of available nodes:
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub>Buckling modification factor</sub>|<sub>Buckling modification factor</sub>|
-<sub>Buckling modification factor by Beam Case Id</sub>|<sub>Buckling modification factor</sub>|
-<sub>Flexural yielding</sub>|<sub>Flexural yielding</sub>|
-<sub>Limiting length for flexural yielding</sub>|<sub>Limiting length for flexural yielding</sub>|
-<sub>Limiting length for flexural inelastic buckling</sub>|<sub>Limiting length for flexural inelastic buckling</sub>|
-<sub>Flexural lateral-torsional buckling</sub>|<sub>Flexural lateral-torsional buckling</sub>|
-<sub>Flexural  flange local buckling </sub>|<sub>Flexural  flange local buckling </sub>|
-<sub>Flexural compression flange yielding </sub>|<sub>Flexural compression flange yielding </sub>|
-<sub>Flexural tension flange yielding </sub>|<sub>Flexural tension flange yielding </sub>|
-<sub>Flexural web or wall local buckling</sub>|<sub>Flexural web or wall local buckling</sub>|
-<sub>Flexural leg or stem local buckling</sub>|<sub>Flexural leg or stem local buckling</sub>|
+<sub> [[Buckling modification factor|BucklingModificationFactor]]</sub>|<sub>Buckling modification factor</sub>|
+<sub> [[Buckling modification factor by Beam Case Id|BucklingModificationFactorByBeamCaseId]]</sub>|<sub>Buckling modification factor</sub>|
+<sub> [[Flexural yielding|FlexuralYielding]]</sub>|<sub>Flexural yielding</sub>|
+<sub> [[Limiting length for flexural yielding|LimitingLengthForFlexuralYielding]]</sub>|<sub>Limiting length for flexural yielding</sub>|
+<sub> [[Limiting length for flexural inelastic buckling|LimitingLengthForFlexuralInelasticBuckling]]</sub>|<sub>Limiting length for flexural inelastic buckling</sub>|
+<sub> [[Flexural lateral-torsional buckling|FlexuralLateralTorsionalBuckling]]</sub>|<sub>Flexural lateral-torsional buckling</sub>|
+<sub> [[Flexural  flange local buckling |FlexuralFlangeLocalBuckling]]</sub>|<sub>Flexural  flange local buckling </sub>|
+<sub> [[Flexural compression flange yielding |FlexuralCompressionFlangeYielding]]</sub>|<sub>Flexural compression flange yielding </sub>|
+<sub> [[Flexural tension flange yielding |FlexuralTensionFlangeYielding]]</sub>|<sub>Flexural tension flange yielding </sub>|
+<sub> [[Flexural web or wall local buckling|FlexuralWebOrWallLocalBuckling]]</sub>|<sub>Flexural web or wall local buckling</sub>|
+<sub> [[Flexural leg or stem local buckling|FlexuralLegOrStemLocalBuckling]]</sub>|<sub>Flexural leg or stem local buckling</sub>|
 
 
 #Shear
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub>Shear case selection for noncircular member</sub>|<sub>Shear case noncircular</sub>|
-<sub>Shear strength noncircular member</sub>|<sub>Shear strength noncircular member</sub>|
-<sub>Shear strength circular member</sub>|<sub>Shear strength circular member</sub>|
+<sub> [[Shear case selection for noncircular member|ShearCaseNonCircular]]</sub>|<sub>Shear case noncircular</sub>|
+<sub> [[Shear strength noncircular member|ShearStrengthNonCircular]]</sub>|<sub>Shear strength noncircular member</sub>|
+<sub> [[Shear strength circular member|ShearStrengthCircular]]</sub>|<sub>Shear strength circular member</sub>|
 
 
 #Combination
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub>[[Combined forces member type selection|NodeSteelInteractionRatio]]</sub>|<sub>Combined forces member type selection</sub>|
-<sub>Interaction ratio</sub>|<sub>Interaction ratio for the combination of forces</sub>|
+<sub> [[Combined forces member type selection|CombinationCaseId]]</sub>|<sub>Combined forces member type selection</sub>|
+<sub> [[Interaction ratio|InteractionRatio]]</sub>|<sub>Interaction ratio for the combination of forces</sub>|
 
 
 #Composite
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub>Beam effective slab width</sub>|<sub>Beam effective slab width</sub>|
-<sub>Deck condition selection</sub>|<sub>Strength of headed  anchor</sub>|
-<sub>Headed anchor position and group factors</sub>|<sub>Strength of headed stud anchor</sub>|
-<sub>Headed anchor weld case selection</sub>|<sub>Strength of headed stud anchor</sub>|
-<sub>Shear strength of headed anchor</sub>|<sub>Shear strength of headed  anchor</sub>|
-<sub>Tensile strength of headed anchor</sub>|<sub>Tensile strength of headed  anchor</sub>|
-<sub>Sum of anchor strength for beam design</sub>|<sub>Strength of headed stud anchor</sub>|
-<sub>Lower-bound moment of inertia</sub>|<sub>Lower-bound moment of inertia</sub>|
-<sub>Positive moment flexural strength </sub>|<sub>Positive moment flexural strength </sub>|
-<sub>Composite steel I shape from shape Id</sub>|<sub>Composite steel I shape from shape Id</sub>|
-<sub>Composite steel I shape from shape from geometry</sub>|<sub>Composite steel I shape from shape from geometry</sub>|
-<sub>Composite steel general shape</sub>|<sub>Composite steel general shape</sub>|
+<sub> [[Beam effective slab width|BeamEffectiveSlabWidth]]</sub>|<sub>Beam effective slab width</sub>|
+<sub> [[Deck condition selection|DeckConditionSelection]]</sub>|<sub>Strength of headed  anchor</sub>|
+<sub> [[Headed anchor position and group factors|HeadedAnchorPositionAndGroupFactors]]</sub>|<sub>Strength of headed stud anchor</sub>|
+<sub> [[Headed anchor weld case selection|HeadedAnchorWeldCaseSelection]]</sub>|<sub>Strength of headed stud anchor</sub>|
+<sub> [[Shear strength of headed anchor|ShearStrengthOfHeadedAnchor]]</sub>|<sub>Shear strength of headed  anchor</sub>|
+<sub> [[Tensile strength of headed anchor|TensileStrengthOfHeadedAnchor]]</sub>|<sub>Tensile strength of headed  anchor</sub>|
+<sub> [[Sum of anchor strength for beam design|DesignSumOfAnchorStrengths]]</sub>|<sub>Strength of headed stud anchor</sub>|
+<sub> [[Lower-bound moment of inertia|LowerBoundMomentOfInertia]]</sub>|<sub>Lower-bound moment of inertia</sub>|
+<sub> [[Positive moment flexural strength |PositiveMomentFlexuralStrength]]</sub>|<sub>Positive moment flexural strength </sub>|
+<sub> [[Composite steel I shape from shape Id|FromShapeId]]</sub>|<sub>Composite steel I shape from shape Id</sub>|
+<sub> [[Composite steel I shape from shape from geometry|FromGeometry]]</sub>|<sub>Composite steel I shape from shape from geometry</sub>|
+<sub> [[Composite steel general shape|FromShape]]</sub>|<sub>Composite steel general shape</sub>|
 
 
 #Connection
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub>Beam cope case selection</sub>|<sub>Beam cope case selection</sub>|
-<sub>Bearing bolt combined tension and shear</sub>|<sub>Bearing bolt combined tension and shear</sub>|
-<sub>Bearing bolt shear strength</sub>|<sub>Bearing bolt shear strength</sub>|
-<sub>Bearing strength at bolt hole</sub>|<sub>Bearing strength at bolt hole</sub>|
-<sub>Block shear strength</sub>|<sub>Block shear strength</sub>|
-<sub>Bolt diameter selection</sub>|<sub>Selection of bolt diameter</sub>|
-<sub>Bolt faying surface selection</sub>|<sub>Bolt faying surface selection</sub>|
-<sub>Bolt filler case selection</sub>|<sub>Bolt filler case selection</sub>|
-<sub>Bolt hole deformation selection</sub>|<sub>Bolt hole deformation</sub>|
-<sub>Bolt hole type selection</sub>|<sub>Bolt hole type</sub>|
-<sub>Bolt minimum edge distance</sub>|<sub>Bolt minimum edge distance</sub>|
-<sub>Bolt clear distance</sub>|<sub>Bolt minimum edge distance</sub>|
-<sub>Bolt nominal hole dimension</sub>|<sub>Bolt nominal hole dimension</sub>|
-<sub>Bolt nominal shear stress</sub>|<sub>Bolt nominal shear stress from AISC Table J3.2</sub>|
-<sub>Bolt nominal tensile stress</sub>|<sub>Bolt nominal tensile stress from AISC Table J3.2</sub>|
-<sub>Bolt tensile strength</sub>|<sub>Bolt tensile strength</sub>|
-<sub>Bolt thread inclusion selection</sub>|<sub>Bolt thread inclusion selection</sub>|
-<sub>Concentrated force flange local bending</sub>|<sub>Concentrated force flange local bending</sub>|
-<sub>Concentrated force web compression buckling</sub>|<sub>Concentrated force web compression buckling</sub>|
-<sub>Concentrated force web local crippling </sub>|<sub>Concentrated force web local crippling </sub>|
-<sub>Concentrated force web local yielding</sub>|<sub>Concentrated force web local yielding</sub>|
-<sub>Concentrated force web panel zone shear</sub>|<sub>Concentrated force web panel zone shear</sub>|
-<sub>Concentrated force web sidesway buckling </sub>|<sub>Concentrated force web sidesway buckling </sub>|
-<sub>Plate strength in compression </sub>|<sub>Connected element strength in compression </sub>|
-<sub>Connected element strength in flexure </sub>|<sub>Connected element strength in flexure </sub>|
-<sub>Connected element strength in shear </sub>|<sub>Connected element strength in shear </sub>|
-<sub>Connected element strength in tension </sub>|<sub>Connected element strength in tension </sub>|
-<sub>Coped section strength in flexure</sub>|<sub>Coped section strength in flexure</sub>|
-<sub>Eccentrically loaded bolt group coefficient</sub>|<sub>Eccentrically loaded bolt group coefficient</sub>|
-<sub>Eccentrically loaded bolt group strength</sub>|<sub>Eccentrically loaded bolt group strength</sub>|
-<sub>Eccentrically loaded weld group coefficient</sub>|<sub>Eccentrically loaded weld group coefficient</sub>|
-<sub>Eccentrically loaded fillet weld group strength</sub>|<sub>Eccentrically loaded fillet weld group strength</sub>|
-<sub>Concentrically loaded fillet weld group strength</sub>|<sub>Concentrically loaded fillet weld group strength</sub>|
-<sub>Weld load type and direction</sub>|<sub>Load type and direction for weld</sub>|
-<sub>Prying action maximum tension force</sub>|<sub>Prying action maximum tension force</sub>|
-<sub>Prying action minimum plate thickness</sub>|<sub>Prying action minimum plate thickness</sub>|
-<sub>Slip-critical bolt combined tension and shear</sub>|<sub>Modified shear strength slip-critical bolt combined tension and shear </sub>|
-<sub>Slip-critical bolt shear strength</sub>|<sub>Slip-critical bolt shear strength</sub>|
-<sub>Stress distribution selection</sub>|<sub>Stress distribution selection</sub>|
-<sub>Weld group pattern selection</sub>|<sub>Weld group pattern selection</sub>|
-<sub>Weld minimum size</sub>|<sub>Weld minimum size</sub>|
-<sub>Weld strength</sub>|<sub>Weld strength</sub>|
-<sub>Weld type selection</sub>|<sub>Weld type selection</sub>|
-<sub>Shear area case selection</sub>|<sub>Case selection for shear area calculations in affected elements in connections (block shear, shear yielding, shear rupture).</sub>|
-<sub>Bolt group shear and tension areas</sub>|<sub>Net and gross shear and tension areas for block shear, shear yielding and shear rupture calculations</sub>|
-<sub>Bolt group bearing strength</sub>|<sub>Strength of bolt group for the bearing on base material limit state</sub>|
-<sub>Whitmore section width</sub>|<sub>Width of Whitmore section</sub>|
-<sub>Extended single plate maximum plate thickness</sub>|<sub>Extended single plate maximum plate thickness</sub>|
-<sub>Extended single plate shear strength without stabilizer</sub>|<sub>Extended single plate shear strength if no stabilizer plates are added</sub>|
-<sub>Stabilized extended single plate torsional moment</sub>|<sub>Extended single plate design moment, to be compared with flexural strength of stabilized single plate</sub>|
-<sub>Stabilized extended single plate torsional strength</sub>|<sub>Torsional strength of extended single plate per AISC SCM Chapter 10</sub>|
-<sub>Extended single plate flexural buckling strength</sub>|<sub>Flexural strength of extended single plate</sub>|
-<sub>Weld strength for outstanding legs of back to back angles</sub>|<sub>Weld strength for outstanding legs of back to back angles</sub>|
-<sub>Weld strength for vertical legs of seat</sub>|<sub>Weld strength for vertical legs of seat</sub>|
-<sub>Triangular seat stiffener plate thickness to preclude buckling</sub>|<sub>Triangular seat stiffener plate thickness to preclude buckling</sub>|
-<sub>Triangular seat stiffener forces</sub>|<sub>Triangular seat stiffener forces</sub>|
-<sub>Triangular seat stiffener strength</sub>|<sub>Triangular seat stiffener strength</sub>|
-<sub>Gusset plate configuration selection</sub>|<sub>Gusset plate configuration selection</sub>|
-<sub>Gusset plate configuration compactness</sub>|<sub>Gusset plate configuration compactness</sub>|
-<sub>GussetPlateEffectiveCompressionLength</sub>|<sub>Gusset plate effective compression length</sub>|
-<sub>Minimum thickness of material supporting fillet weld</sub>|<sub>Gusset plate effective compression length</sub>|
-<sub>GussetToColumnConnectionAlphaIdeal</sub>|<sub>Distance from the face of the column flange or web to the ideal centroid of the gusset-to-beam connection for brace connection.</sub>|
-<sub>GussetToBeamConnectionBetaIdeal</sub>|<sub>Distance from the face of the beam flange to the ideal centroid of the gusset-to-column connection for brace connection.</sub>|
-<sub>UFMForcesNoMomentsAtInterfaces</sub>|<sub></sub>|
-<sub>UFMForcesMomentAtBeamGussetInterface</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when moment is present at BEAM-to-gusset interface. </sub>|
-<sub>UFMForcesMomentAtColumnGussetInterface</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when moment is present at COLUMN-to-gusset interface. </sub>|
-<sub>UFMForcesSpecialCase1</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Non concentric connection case, when when the line of brace force goes through point with coordinate offsets x_brace, y_brace.</sub>|
-<sub>UFMForcesSpecialCase2</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when beam shear reaction contribution is reduced by a force  DeltaV_b.</sub>|
-<sub>UFMForcesSpecialCase3</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when gusset is connected to beam only.</sub>|
-<sub>Base plate</sub>|<sub>Base plate object required for calculations of minimum thickness etc.</sub>|
-<sub>Base plate shape selection</sub>|<sub>Base plate configuration selection</sub>|
-<sub>Base plate bearing strength</sub>|<sub>Base plate bearing strength</sub>|
-<sub>Concentrically loaded  base plate minimum thickness</sub>|<sub>Concentrically loaded  base plate minimum thickness</sub>|
-<sub>Eccentically  loaded  base plate minimum thickness</sub>|<sub>Eccentically  loaded  base plate minimum thickness</sub>|
-<sub>Tension loaded base plate minimum thickness</sub>|<sub>Tension loaded base plate minimum thickness</sub>|
+<sub> [[Beam cope case selection|BeamCopeCase]]</sub>|<sub>Beam cope case selection</sub>|
+<sub> [[Bearing bolt combined tension and shear|ModifiedBoltShearStrength]]</sub>|<sub>Bearing bolt combined tension and shear</sub>|
+<sub> [[Bearing bolt shear strength|BearingBoltShearStrength]]</sub>|<sub>Bearing bolt shear strength</sub>|
+<sub> [[Bearing strength at bolt hole|BearingStrengthAtBoltHole]]</sub>|<sub>Bearing strength at bolt hole</sub>|
+<sub> [[Block shear strength|BlockShearStrength]]</sub>|<sub>Block shear strength</sub>|
+<sub> [[Bolt diameter selection|BoltDiameter]]</sub>|<sub>Selection of bolt diameter</sub>|
+<sub> [[Bolt faying surface selection|BoltFayingSurfaceClass]]</sub>|<sub>Bolt faying surface selection</sub>|
+<sub> [[Bolt filler case selection|BoltFillerCaseSelection]]</sub>|<sub>Bolt filler case selection</sub>|
+<sub> [[Bolt hole deformation selection|DeformationAtTheBoltHoleAtServiceLoad]]</sub>|<sub>Bolt hole deformation</sub>|
+<sub> [[Bolt hole type selection|TypeOfBoltHole]]</sub>|<sub>Bolt hole type</sub>|
+<sub> [[Bolt minimum edge distance|MinimumBoltEdgeDistance]]</sub>|<sub>Bolt minimum edge distance</sub>|
+<sub> [[Bolt clear distance|BoltClearDistance]]</sub>|<sub>Bolt minimum edge distance</sub>|
+<sub> [[Bolt nominal hole dimension|BoltHoleSize]]</sub>|<sub>Bolt nominal hole dimension</sub>|
+<sub> [[Bolt nominal shear stress|BearingBoltNominalShearStress]]</sub>|<sub>Bolt nominal shear stress from AISC Table J3.2</sub>|
+<sub> [[Bolt nominal tensile stress|BoltNominalTensileStress]]</sub>|<sub>Bolt nominal tensile stress from AISC Table J3.2</sub>|
+<sub> [[Bolt tensile strength|BoltTensileStrength]]</sub>|<sub>Bolt tensile strength</sub>|
+<sub> [[Bolt thread inclusion selection|ThreadCase]]</sub>|<sub>Bolt thread inclusion selection</sub>|
+<sub> [[Concentrated force flange local bending|FlangeLocalBending]]</sub>|<sub>Concentrated force flange local bending</sub>|
+<sub> [[Concentrated force web compression buckling|WebCompressionBuckling]]</sub>|<sub>Concentrated force web compression buckling</sub>|
+<sub> [[Concentrated force web local crippling |WebLocalCrippling]]</sub>|<sub>Concentrated force web local crippling </sub>|
+<sub> [[Concentrated force web local yielding|WebLocalYielding]]</sub>|<sub>Concentrated force web local yielding</sub>|
+<sub> [[Concentrated force web panel zone shear|WebPanelZoneShear]]</sub>|<sub>Concentrated force web panel zone shear</sub>|
+<sub> [[Concentrated force web sidesway buckling |WebSideswayBuckling]]</sub>|<sub>Concentrated force web sidesway buckling </sub>|
+<sub> [[Plate strength in compression |PlateStrengthInCompression]]</sub>|<sub>Connected element strength in compression </sub>|
+<sub> [[Connected element strength in flexure |ConnectedElementStrengthInFlexure]]</sub>|<sub>Connected element strength in flexure </sub>|
+<sub> [[Connected element strength in shear |ConnectedElementStrengthInShear]]</sub>|<sub>Connected element strength in shear </sub>|
+<sub> [[Connected element strength in tension |ConnectedElementStrengthInTension]]</sub>|<sub>Connected element strength in tension </sub>|
+<sub> [[Coped section strength in flexure|CopedSectionStrengthInFlexure]]</sub>|<sub>Coped section strength in flexure</sub>|
+<sub> [[Eccentrically loaded bolt group coefficient|BoltGroupCoefficient]]</sub>|<sub>Eccentrically loaded bolt group coefficient</sub>|
+<sub> [[Eccentrically loaded bolt group strength|BoltGroupStrength]]</sub>|<sub>Eccentrically loaded bolt group strength</sub>|
+<sub> [[Eccentrically loaded weld group coefficient|FilletWeldGroupCoefficient]]</sub>|<sub>Eccentrically loaded weld group coefficient</sub>|
+<sub> [[Eccentrically loaded fillet weld group strength|FilletWeldGroupEccentricLoadStrength]]</sub>|<sub>Eccentrically loaded fillet weld group strength</sub>|
+<sub> [[Concentrically loaded fillet weld group strength|FilletWeldGroupConcentricLoadStrength]]</sub>|<sub>Concentrically loaded fillet weld group strength</sub>|
+<sub> [[Weld load type and direction|TypeOfLoadOnWeld]]</sub>|<sub>Load type and direction for weld</sub>|
+<sub> [[Prying action maximum tension force|MaximumTensileForceWithEffectsOfPryingAction]]</sub>|<sub>Prying action maximum tension force</sub>|
+<sub> [[Prying action minimum plate thickness|MinimumPlateThicknessEffectsOfPryingAction]]</sub>|<sub>Prying action minimum plate thickness</sub>|
+<sub> [[Slip-critical bolt combined tension and shear|SlipCriticalBoltCombinedTensionAndShear]]</sub>|<sub>Modified shear strength slip-critical bolt combined tension and shear </sub>|
+<sub> [[Slip-critical bolt shear strength|SlipCriticalBoltShearStrength]]</sub>|<sub>Slip-critical bolt shear strength</sub>|
+<sub> [[Stress distribution selection|ConnectionStressDistribution]]</sub>|<sub>Stress distribution selection</sub>|
+<sub> [[Weld group pattern selection|WeldGroupType]]</sub>|<sub>Weld group pattern selection</sub>|
+<sub> [[Weld minimum size|MinimumWeldSize]]</sub>|<sub>Weld minimum size</sub>|
+<sub> [[Weld strength|WeldStrength]]</sub>|<sub>Weld strength</sub>|
+<sub> [[Weld type selection|TypeOfWeld]]</sub>|<sub>Weld type selection</sub>|
+<sub> [[Shear area case selection|ShearAreaCaseSelection]]</sub>|<sub>Case selection for shear area calculations in affected elements in connections (block shear, shear yielding, shear rupture).</sub>|
+<sub> [[Bolt group shear and tension areas|BoltGroupShearAndTensionAreas]]</sub>|<sub>Net and gross shear and tension areas for block shear, shear yielding and shear rupture calculations</sub>|
+<sub> [[Bolt group bearing strength|BoltGroupBearingStrength]]</sub>|<sub>Strength of bolt group for the bearing on base material limit state</sub>|
+<sub> [[Whitmore section width|WhitmoreSectionWidth]]</sub>|<sub>Width of Whitmore section</sub>|
+<sub> [[Extended single plate maximum plate thickness|ExtendedSinglePlateMaxPlateThickness]]</sub>|<sub>Extended single plate maximum plate thickness</sub>|
+<sub> [[Extended single plate shear strength without stabilizer|ExtendedSinglePlateShearStrengthWithoutStabilizer]]</sub>|<sub>Extended single plate shear strength if no stabilizer plates are added</sub>|
+<sub> [[Stabilized extended single plate torsional moment|StabilizedExtendedSinglePlateTorsionalMoment]]</sub>|<sub>Extended single plate design moment, to be compared with flexural strength of stabilized single plate</sub>|
+<sub> [[Stabilized extended single plate torsional strength|StabilizedExtendedSinglePlateTorsionalStrength]]</sub>|<sub>Torsional strength of extended single plate per AISC SCM Chapter 10</sub>|
+<sub> [[Extended single plate flexural buckling strength|ExtendedSinglePlateFlexuralBucklingStrength]]</sub>|<sub>Flexural strength of extended single plate</sub>|
+<sub> [[Weld strength for outstanding legs of back to back angles|WeldStrengthForOutstandingLegsOfBacktoBackAngles]]</sub>|<sub>Weld strength for outstanding legs of back to back angles</sub>|
+<sub> [[Weld strength for vertical legs of seat|WeldStrengthForVerticalLegsOfSeat]]</sub>|<sub>Weld strength for vertical legs of seat</sub>|
+<sub> [[Triangular seat stiffener plate thickness to preclude buckling|TriangularSeatStiffenerPlateThicknessToPrecludeBuckling]]</sub>|<sub>Triangular seat stiffener plate thickness to preclude buckling</sub>|
+<sub> [[Triangular seat stiffener forces|TriangularSeatStiffenerForces]]</sub>|<sub>Triangular seat stiffener forces</sub>|
+<sub> [[Triangular seat stiffener strength|TriangularSeatStiffenerStrength]]</sub>|<sub>Triangular seat stiffener strength</sub>|
+<sub> [[Gusset plate configuration selection|GussetPlateConfigurationId]]</sub>|<sub>Gusset plate configuration selection</sub>|
+<sub> [[Gusset plate configuration compactness|GussetPlateConfigurationCompactness]]</sub>|<sub>Gusset plate configuration compactness</sub>|
+<sub> [[GussetPlateEffectiveCompressionLength|GussetPlateEffectiveCompressionLength]]</sub>|<sub>Gusset plate effective compression length</sub>|
+<sub> [[Minimum thickness of material supporting fillet weld|MinimumThicknessOfMaterialSupportingFilletWeld]]</sub>|<sub>Gusset plate effective compression length</sub>|
+<sub> [[Alpha ideal (gusset to column connection)|GussetToColumnConnectionAlphaIdeal]]</sub>|<sub>Distance from the face of the column flange or web to the ideal centroid of the gusset-to-beam connection for brace connection.</sub>|
+<sub> [[Beta ideal (gusset  to beam  connection)|GussetToBeamConnectionBetaIdeal]]</sub>|<sub>Distance from the face of the beam flange to the ideal centroid of the gusset-to-column connection for brace connection.</sub>|
+<sub> [[UFM  forces no moments at interfaces|UFMForcesNoMomentsAtInterfaces]]</sub>|<sub></sub>|
+<sub> [[UFM forces moment at beam gusset interface|UFMForcesMomentAtBeamGussetInterface]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when moment is present at BEAM-to-gusset interface. </sub>|
+<sub> [[UFM forces moment at column gusset interface|UFMForcesMomentAtColumnGussetInterface]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when moment is present at COLUMN-to-gusset interface. </sub>|
+<sub> [[UFM forces special case 1|UFMForcesSpecialCase1]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Non concentric connection case, when when the line of brace force goes through point with coordinate offsets x_brace, y_brace.</sub>|
+<sub> [[UFM forces special case 2|UFMForcesSpecialCase2]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when beam shear reaction contribution is reduced by a force  DeltaV_b.</sub>|
+<sub> [[UFM forces special case 3|UFMForcesSpecialCase3]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when gusset is connected to beam only.</sub>|
+<sub> [[Base plate|BasePlateShape]]</sub>|<sub>Base plate object required for calculations of minimum thickness etc.</sub>|
+<sub> [[Base plate shape selection|BasePlateShapeSelection]]</sub>|<sub>Base plate configuration selection</sub>|
+<sub> [[Base plate bearing strength|BasePlateBearingStrength]]</sub>|<sub>Base plate bearing strength</sub>|
+<sub> [[Concentrically loaded  base plate minimum thickness|ConcentricallyLoadedBasePlateMinimumThickness]]</sub>|<sub>Concentrically loaded  base plate minimum thickness</sub>|
+<sub> [[Eccentically  loaded  base plate minimum thickness|EccenticallyLoadedBasePlateMinimumThickness]]</sub>|<sub>Eccentically  loaded  base plate minimum thickness</sub>|
+<sub> [[Tension loaded base plate minimum thickness|TensionLoadedBasePlateMinimumThickness]]</sub>|<sub>Tension loaded base plate minimum thickness</sub>|
 
