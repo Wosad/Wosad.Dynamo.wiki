@@ -59,7 +59,7 @@ Below is the list of available nodes:
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub>Combined forces member type selection</sub>|<sub>Combined forces member type selection</sub>|
+<sub>[[Combined forces member type selection|NodeSteelInteractionRatio]]</sub>|<sub>Combined forces member type selection</sub>|
 <sub>Interaction ratio</sub>|<sub>Interaction ratio for the combination of forces</sub>|
 
 
