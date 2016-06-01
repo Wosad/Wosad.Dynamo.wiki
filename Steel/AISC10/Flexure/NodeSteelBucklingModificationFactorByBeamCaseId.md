@@ -3,9 +3,10 @@
 #Buckling modification factor by Beam Case Id#
 Buckling modification factor
 ##Input parameters:##
-BeamCaseId
+* BeamCaseId
+
 ##Output parameters:##
-C_b
+* C_b
 
 
 ***

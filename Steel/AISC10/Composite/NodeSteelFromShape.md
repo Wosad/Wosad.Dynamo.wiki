@@ -3,9 +3,10 @@
 #Composite steel general shape#
 Composite steel general shape
 ##Input parameters:##
-Shape
+* Shape
+
 ##Output parameters:##
-CompositeSectionGeneral
+* CompositeSectionGeneral
 
 
 ***

@@ -3,9 +3,10 @@
 #Bolt diameter selection#
 Selection of bolt diameter
 ##Input parameters:##
-BoltMaterialId
+* BoltMaterialId
+
 ##Output parameters:##
-d_b
+* d_b
 
 
 ***

@@ -3,10 +3,11 @@
 #Whitmore section width#
 Width of Whitmore section
 ##Input parameters:##
-l
-b_con
+* l
+* b_con
+
 ##Output parameters:##
-b_Whitmore
+* b_Whitmore
 
 
 ***

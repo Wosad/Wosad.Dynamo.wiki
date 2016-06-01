@@ -3,9 +3,10 @@
 #Bolt minimum edge distance#
 Bolt minimum edge distance
 ##Input parameters:##
-d_b
+* d_b
+
 ##Output parameters:##
-l_e
+* l_e
 
 
 ***

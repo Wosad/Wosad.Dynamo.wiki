@@ -3,10 +3,11 @@
 #Bolt nominal shear stress#
 Bolt nominal shear stress from AISC Table J3.2
 ##Input parameters:##
-BoltMaterialId
-BoltThreadCase
+* BoltMaterialId
+* BoltThreadCase
+
 ##Output parameters:##
-F_nv
+* F_nv
 
 
 ***

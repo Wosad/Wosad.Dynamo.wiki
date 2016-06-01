@@ -3,15 +3,16 @@
 #Flexural yielding#
 Flexural yielding
 ##Input parameters:##
-Shape
-BendingAxis
-FlexuralCompressionLocation
-F_y
-E
-IsRolledMember
+* Shape
+* BendingAxis
+* FlexuralCompressionLocation
+* F_y
+* E
+* IsRolledMember
+
 ##Output parameters:##
-phiM_n
-IsApplicable
+* phiM_n
+* IsApplicable
 
 
 ***

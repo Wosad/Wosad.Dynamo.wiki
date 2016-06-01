@@ -3,9 +3,10 @@
 #Composite steel I shape from shape Id#
 Composite steel I shape from shape Id
 ##Input parameters:##
-ShapeId
+* ShapeId
+
 ##Output parameters:##
-CompositeSectionI
+* CompositeSectionI
 
 
 ***
