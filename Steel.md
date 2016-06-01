@@ -9,77 +9,76 @@ Below is the list of available nodes:
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub> [[Recommended material selection |NodeSteelSteelMaterial]]</sub>|<sub>Selection of material and grade for structural steel</sub>|
-<sub> [[Material mechanical properties|NodeSteelMaterialMechanicalProperties]]</sub>|<sub>Yield and ultimate stress for slected steel material as well as modulus of elasticity and shear modulus</sub>|
+<sub> [[Recommended material selection |Steel.AISC10.General.SteelMaterial]]</sub>|<sub>Selection of material and grade for structural steel</sub>|
+<sub> [[Material mechanical properties|Steel.AISC10.General.MaterialProperties.MaterialMechanicalProperties]]</sub>|<sub>Yield and ultimate stress for slected steel material as well as modulus of elasticity and shear modulus</sub>|
+
 
 #Tension
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub> [[Tensile strength |NodeSteelTensileStrength]]</sub>|<sub>Member tensile strength </sub>|
-<sub> [[Shear lag case selection|NodeSteelShearLagCase]]</sub>|<sub>Selection of case for calculation of shear lag factor</sub>|
-<sub> [[Shear lag factor|NodeSteelShearLagFactor]]</sub>|<sub>Shear lag factor</sub>|
-<sub> [[Effective net area |NodeSteelEffectiveNetArea]]</sub>|<sub>Effective area for tensile strength</sub>|
+<sub> [[Tensile strength |Steel.AISC10.Tension.TensileStrength]]</sub>|<sub>Member tensile strength </sub>|
+<sub> [[Shear lag case selection|Steel.AISC10.Tension.ShearLagCase]]</sub>|<sub>Selection of case for calculation of shear lag factor</sub>|
+<sub> [[Shear lag factor|Steel.AISC10.Tension.ShearLagFactor]]</sub>|<sub>Shear lag factor</sub>|
+<sub> [[Effective net area |Steel.AISC10.Tension.EffectiveNetArea]]</sub>|<sub>Effective area for tensile strength</sub>|
 
 #Compression
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub> [[FlexuralBucklingStrength|NodeSteelFlexuralBucklingStrength]]</sub>|<sub>Flexural buckling strength</sub>|
-<sub> [[TorsionalAndFlexuralTorsionalBucklingStrength|NodeSteelTorsionalAndFlexuralTorsionalBucklingStrength]]</sub>|<sub>Torsional and flexural torsional buckling strength</sub>|
+<sub> [[FlexuralBucklingStrength|Steel.AISC10.Compression.FlexuralBucklingStrength]]</sub>|<sub>Flexural buckling strength</sub>|
+<sub> [[TorsionalAndFlexuralTorsionalBucklingStrength|Steel.AISC10.Compression.TorsionalAndFlexuralTorsionalBucklingStrength]]</sub>|<sub>Torsional and flexural torsional buckling strength</sub>|
+
 
 
 #Flexure
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub> [[Buckling modification factor|NodeSteelBucklingModificationFactor]]</sub>|<sub>Buckling modification factor</sub>|
-<sub> [[Buckling modification factor by Beam Case Id|NodeSteelBucklingModificationFactorByBeamCaseId]]</sub>|<sub>Buckling modification factor</sub>|
-<sub> [[Flexural yielding|NodeSteelFlexuralYielding]]</sub>|<sub>Flexural yielding</sub>|
-<sub> [[Limiting length for flexural yielding|NodeSteelLimitingLengthForFlexuralYielding]]</sub>|<sub>Limiting length for flexural yielding</sub>|
-<sub> [[Limiting length for flexural inelastic buckling|NodeSteelLimitingLengthForFlexuralInelasticBuckling]]</sub>|<sub>Limiting length for flexural inelastic buckling</sub>|
-<sub> [[Flexural lateral-torsional buckling|NodeSteelFlexuralLateralTorsionalBuckling]]</sub>|<sub>Flexural lateral-torsional buckling</sub>|
-<sub> [[Flexural  flange local buckling |NodeSteelFlexuralFlangeLocalBuckling]]</sub>|<sub>Flexural  flange local buckling </sub>|
-<sub> [[Flexural compression flange yielding |NodeSteelFlexuralCompressionFlangeYielding]]</sub>|<sub>Flexural compression flange yielding </sub>|
-<sub> [[Flexural tension flange yielding |NodeSteelFlexuralTensionFlangeYielding]]</sub>|<sub>Flexural tension flange yielding </sub>|
-<sub> [[Flexural web or wall local buckling|NodeSteelFlexuralWebOrWallLocalBuckling]]</sub>|<sub>Flexural web or wall local buckling</sub>|
-<sub> [[Flexural leg or stem local buckling|NodeSteelFlexuralLegOrStemLocalBuckling]]</sub>|<sub>Flexural leg or stem local buckling</sub>|
-
+<sub> [[Buckling modification factor|Steel.AISC10.Flexure.GeneralParameters.BucklingModificationFactor]]</sub>|<sub>Buckling modification factor</sub>|
+<sub> [[Buckling modification factor by Beam Case Id|Steel.AISC10.Flexure.GeneralParameters.BucklingModificationFactorByBeamCaseId]]</sub>|<sub>Buckling modification factor</sub>|
+<sub> [[Flexural yielding|Steel.AISC10.Flexure.FlexuralYielding]]</sub>|<sub>Flexural yielding</sub>|
+<sub> [[Limiting length for flexural yielding|Steel.AISC10.Flexure.LimitingLengthForFlexuralYielding]]</sub>|<sub>Limiting length for flexural yielding</sub>|
+<sub> [[Limiting length for flexural inelastic buckling|Steel.AISC10.Flexure.LimitingLengthForFlexuralInelasticBuckling]]</sub>|<sub>Limiting length for flexural inelastic buckling</sub>|
+<sub> [[Flexural lateral-torsional buckling|Steel.AISC10.Flexure.FlexuralLateralTorsionalBuckling]]</sub>|<sub>Flexural lateral-torsional buckling</sub>|
+<sub> [[Flexural  flange local buckling |Steel.AISC10.Flexure.FlexuralFlangeLocalBuckling]]</sub>|<sub>Flexural  flange local buckling </sub>|
+<sub> [[Flexural compression flange yielding |Steel.AISC10.Flexure.FlexuralCompressionFlangeYielding]]</sub>|<sub>Flexural compression flange yielding </sub>|
+<sub> [[Flexural tension flange yielding |Steel.AISC10.Flexure.FlexuralTensionFlangeYielding]]</sub>|<sub>Flexural tension flange yielding </sub>|
+<sub> [[Flexural web or wall local buckling|Steel.AISC10.Flexure.FlexuralWebOrWallLocalBuckling]]</sub>|<sub>Flexural web or wall local buckling</sub>|
+<sub> [[Flexural leg or stem local buckling|Steel.AISC10.Flexure.FlexuralLegOrStemLocalBuckling]]</sub>|<sub>Flexural leg or stem local buckling</sub>|
 
 #Shear
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub> [[Shear case selection for noncircular member|NodeSteelShearCaseNonCircular]]</sub>|<sub>Shear case noncircular</sub>|
-<sub> [[Shear strength noncircular member|NodeSteelShearStrengthNonCircular]]</sub>|<sub>Shear strength noncircular member</sub>|
-<sub> [[Shear strength circular member|NodeSteelShearStrengthCircular]]</sub>|<sub>Shear strength circular member</sub>|
+<sub> [[Shear case selection for noncircular member|Steel.AISC10.Shear.ShearCaseNonCircular]]</sub>|<sub>Shear case noncircular</sub>|
+<sub> [[Shear strength noncircular member|Steel.AISC10.Shear.ShearStrengthNonCircular]]</sub>|<sub>Shear strength noncircular member</sub>|
+<sub> [[Shear strength circular member|Steel.AISC10.Shear.ShearStrengthCircular]]</sub>|<sub>Shear strength circular member</sub>|
 
 
 #Combination
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub> [[Combined forces member type selection|NodeSteelCombinationCaseId]]</sub>|<sub>Combined forces member type selection</sub>|
-<sub> [[Interaction ratio|NodeSteelInteractionRatio]]</sub>|<sub>Interaction ratio for the combination of forces</sub>|
-
+<sub> [[Combined forces member type selection|Steel.AISC10.Combination.CombinationCaseId]]</sub>|<sub>Combined forces member type selection</sub>|
+<sub> [[Interaction ratio|Steel.AISC10.Combination.InteractionRatio]]</sub>|<sub>Interaction ratio for the combination of forces</sub>|
 
 #Composite
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub> [[Beam effective slab width|NodeSteelBeamEffectiveSlabWidth]]</sub>|<sub>Beam effective slab width</sub>|
-<sub> [[Deck condition selection|NodeSteelDeckConditionSelection]]</sub>|<sub>Strength of headed  anchor</sub>|
-<sub> [[Headed anchor position and group factors|NodeSteelHeadedAnchorPositionAndGroupFactors]]</sub>|<sub>Strength of headed stud anchor</sub>|
-<sub> [[Headed anchor weld case selection|NodeSteelHeadedAnchorWeldCaseSelection]]</sub>|<sub>Strength of headed stud anchor</sub>|
-<sub> [[Shear strength of headed anchor|NodeSteelShearStrengthOfHeadedAnchor]]</sub>|<sub>Shear strength of headed  anchor</sub>|
-<sub> [[Tensile strength of headed anchor|NodeSteelTensileStrengthOfHeadedAnchor]]</sub>|<sub>Tensile strength of headed  anchor</sub>|
-<sub> [[Sum of anchor strength for beam design|NodeSteelDesignSumOfAnchorStrengths]]</sub>|<sub>Strength of headed stud anchor</sub>|
-<sub> [[Lower-bound moment of inertia|NodeSteelLowerBoundMomentOfInertia]]</sub>|<sub>Lower-bound moment of inertia</sub>|
-<sub> [[Positive moment flexural strength |NodeSteelPositiveMomentFlexuralStrength]]</sub>|<sub>Positive moment flexural strength </sub>|
-<sub> [[Composite steel I shape from shape Id|NodeSteelFromShapeId]]</sub>|<sub>Composite steel I shape from shape Id</sub>|
-<sub> [[Composite steel I shape from shape from geometry|NodeSteelFromGeometry]]</sub>|<sub>Composite steel I shape from shape from geometry</sub>|
-<sub> [[Composite steel general shape|NodeSteelFromShape]]</sub>|<sub>Composite steel general shape</sub>|
-
+<sub> [[Beam effective slab width|Steel.AISC10.Composite.Flexure.BeamEffectiveSlabWidth]]</sub>|<sub>Beam effective slab width</sub>|
+<sub> [[Deck condition selection|Steel.AISC10.Composite.Anchor.DeckConditionSelection]]</sub>|<sub>Strength of headed  anchor</sub>|
+<sub> [[Headed anchor position and group factors|Steel.AISC10.Composite.Anchor.HeadedAnchorPositionAndGroupFactors]]</sub>|<sub>Strength of headed stud anchor</sub>|
+<sub> [[Headed anchor weld case selection|Steel.AISC10.Composite.Anchor.HeadedAnchorWeldCaseSelection]]</sub>|<sub>Strength of headed stud anchor</sub>|
+<sub> [[Shear strength of headed anchor|Steel.AISC10.Composite.Anchor.ShearStrengthOfHeadedAnchor]]</sub>|<sub>Shear strength of headed  anchor</sub>|
+<sub> [[Tensile strength of headed anchor|Steel.AISC10.Composite.Anchor.TensileStrengthOfHeadedAnchor]]</sub>|<sub>Tensile strength of headed  anchor</sub>|
+<sub> [[Sum of anchor strength for beam design|Steel.AISC10.Composite.Anchor.DesignSumOfAnchorStrengths]]</sub>|<sub>Strength of headed stud anchor</sub>|
+<sub> [[Lower-bound moment of inertia|Steel.AISC10.Composite.Flexure.LowerBoundMomentOfInertia]]</sub>|<sub>Lower-bound moment of inertia</sub>|
+<sub> [[Positive moment flexural strength |Steel.AISC10.Composite.Flexure.PositiveMomentFlexuralStrength]]</sub>|<sub>Positive moment flexural strength </sub>|
+<sub> [[Composite steel I shape from shape Id|Steel.AISC10.Composite.Sections.CompositeSectionI.FromShapeId]]</sub>|<sub>Composite steel I shape from shape Id</sub>|
+<sub> [[Composite steel I shape from shape from geometry|Steel.AISC10.Composite.Sections.CompositeSectionI.FromGeometry]]</sub>|<sub>Composite steel I shape from shape from geometry</sub>|
+<sub> [[Composite steel general shape|Steel.AISC10.Composite.Sections.CompositeSectionGeneral.FromShape]]</sub>|<sub>Composite steel general shape</sub>|
 
 #Connection
 
