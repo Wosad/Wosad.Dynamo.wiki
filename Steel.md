@@ -85,79 +85,81 @@ Below is the list of available nodes:
 
 | <sub>Node name </sub>       | <sub>Description</sub>
 | ------------- |:-------------|
-<sub> [[Beam cope case selection|NodeSteelBeamCopeCase]]</sub>|<sub>Beam cope case selection</sub>|
-<sub> [[Bearing bolt combined tension and shear|NodeSteelModifiedBoltShearStrength]]</sub>|<sub>Bearing bolt combined tension and shear</sub>|
-<sub> [[Bearing bolt shear strength|NodeSteelBearingBoltShearStrength]]</sub>|<sub>Bearing bolt shear strength</sub>|
-<sub> [[Bearing strength at bolt hole|NodeSteelBearingStrengthAtBoltHole]]</sub>|<sub>Bearing strength at bolt hole</sub>|
-<sub> [[Block shear strength|NodeSteelBlockShearStrength]]</sub>|<sub>Block shear strength</sub>|
-<sub> [[Bolt diameter selection|NodeSteelBoltDiameter]]</sub>|<sub>Selection of bolt diameter</sub>|
-<sub> [[Bolt faying surface selection|NodeSteelBoltFayingSurfaceClass]]</sub>|<sub>Bolt faying surface selection</sub>|
-<sub> [[Bolt filler case selection|NodeSteelBoltFillerCaseSelection]]</sub>|<sub>Bolt filler case selection</sub>|
-<sub> [[Bolt hole deformation selection|NodeSteelDeformationAtTheBoltHoleAtServiceLoad]]</sub>|<sub>Bolt hole deformation</sub>|
-<sub> [[Bolt hole type selection|NodeSteelTypeOfBoltHole]]</sub>|<sub>Bolt hole type</sub>|
-<sub> [[Bolt minimum edge distance|NodeSteelMinimumBoltEdgeDistance]]</sub>|<sub>Bolt minimum edge distance</sub>|
-<sub> [[Bolt clear distance|NodeSteelBoltClearDistance]]</sub>|<sub>Bolt minimum edge distance</sub>|
-<sub> [[Bolt nominal hole dimension|NodeSteelBoltHoleSize]]</sub>|<sub>Bolt nominal hole dimension</sub>|
-<sub> [[Bolt nominal shear stress|NodeSteelBearingBoltNominalShearStress]]</sub>|<sub>Bolt nominal shear stress from AISC Table J3.2</sub>|
-<sub> [[Bolt nominal tensile stress|NodeSteelBoltNominalTensileStress]]</sub>|<sub>Bolt nominal tensile stress from AISC Table J3.2</sub>|
-<sub> [[Bolt tensile strength|NodeSteelBoltTensileStrength]]</sub>|<sub>Bolt tensile strength</sub>|
-<sub> [[Bolt thread inclusion selection|NodeSteelThreadCase]]</sub>|<sub>Bolt thread inclusion selection</sub>|
-<sub> [[Concentrated force flange local bending|NodeSteelFlangeLocalBending]]</sub>|<sub>Concentrated force flange local bending</sub>|
-<sub> [[Concentrated force web compression buckling|NodeSteelWebCompressionBuckling]]</sub>|<sub>Concentrated force web compression buckling</sub>|
-<sub> [[Concentrated force web local crippling |NodeSteelWebLocalCrippling]]</sub>|<sub>Concentrated force web local crippling </sub>|
-<sub> [[Concentrated force web local yielding|NodeSteelWebLocalYielding]]</sub>|<sub>Concentrated force web local yielding</sub>|
-<sub> [[Concentrated force web panel zone shear|NodeSteelWebPanelZoneShear]]</sub>|<sub>Concentrated force web panel zone shear</sub>|
-<sub> [[Concentrated force web sidesway buckling |NodeSteelWebSideswayBuckling]]</sub>|<sub>Concentrated force web sidesway buckling </sub>|
-<sub> [[Plate strength in compression |NodeSteelPlateStrengthInCompression]]</sub>|<sub>Connected element strength in compression </sub>|
-<sub> [[Connected element strength in flexure |NodeSteelConnectedElementStrengthInFlexure]]</sub>|<sub>Connected element strength in flexure </sub>|
-<sub> [[Connected element strength in shear |NodeSteelConnectedElementStrengthInShear]]</sub>|<sub>Connected element strength in shear </sub>|
-<sub> [[Connected element strength in tension |NodeSteelConnectedElementStrengthInTension]]</sub>|<sub>Connected element strength in tension </sub>|
-<sub> [[Coped section strength in flexure|NodeSteelCopedSectionStrengthInFlexure]]</sub>|<sub>Coped section strength in flexure</sub>|
-<sub> [[Eccentrically loaded bolt group coefficient|NodeSteelBoltGroupCoefficient]]</sub>|<sub>Eccentrically loaded bolt group coefficient</sub>|
-<sub> [[Eccentrically loaded bolt group strength|NodeSteelBoltGroupStrength]]</sub>|<sub>Eccentrically loaded bolt group strength</sub>|
-<sub> [[Eccentrically loaded weld group coefficient|NodeSteelFilletWeldGroupCoefficient]]</sub>|<sub>Eccentrically loaded weld group coefficient</sub>|
-<sub> [[Eccentrically loaded fillet weld group strength|NodeSteelFilletWeldGroupEccentricLoadStrength]]</sub>|<sub>Eccentrically loaded fillet weld group strength</sub>|
-<sub> [[Concentrically loaded fillet weld group strength|NodeSteelFilletWeldGroupConcentricLoadStrength]]</sub>|<sub>Concentrically loaded fillet weld group strength</sub>|
-<sub> [[Weld load type and direction|NodeSteelTypeOfLoadOnWeld]]</sub>|<sub>Load type and direction for weld</sub>|
-<sub> [[Prying action maximum tension force|NodeSteelMaximumTensileForceWithEffectsOfPryingAction]]</sub>|<sub>Prying action maximum tension force</sub>|
-<sub> [[Prying action minimum plate thickness|NodeSteelMinimumPlateThicknessEffectsOfPryingAction]]</sub>|<sub>Prying action minimum plate thickness</sub>|
-<sub> [[Slip-critical bolt combined tension and shear|NodeSteelSlipCriticalBoltCombinedTensionAndShear]]</sub>|<sub>Modified shear strength slip-critical bolt combined tension and shear </sub>|
-<sub> [[Slip-critical bolt shear strength|NodeSteelSlipCriticalBoltShearStrength]]</sub>|<sub>Slip-critical bolt shear strength</sub>|
-<sub> [[Stress distribution selection|NodeSteelConnectionStressDistribution]]</sub>|<sub>Stress distribution selection</sub>|
-<sub> [[Weld group pattern selection|NodeSteelWeldGroupType]]</sub>|<sub>Weld group pattern selection</sub>|
-<sub> [[Weld minimum size|NodeSteelMinimumWeldSize]]</sub>|<sub>Weld minimum size</sub>|
-<sub> [[Weld strength|NodeSteelWeldStrength]]</sub>|<sub>Weld strength</sub>|
-<sub> [[Weld type selection|NodeSteelTypeOfWeld]]</sub>|<sub>Weld type selection</sub>|
-<sub> [[Shear area case selection|NodeSteelShearAreaCaseSelection]]</sub>|<sub>Case selection for shear area calculations in affected elements in connections (block shear, shear yielding, shear rupture).</sub>|
-<sub> [[Bolt group shear and tension areas|NodeSteelBoltGroupShearAndTensionAreas]]</sub>|<sub>Net and gross shear and tension areas for block shear, shear yielding and shear rupture calculations</sub>|
-<sub> [[Bolt group bearing strength|NodeSteelBoltGroupBearingStrength]]</sub>|<sub>Strength of bolt group for the bearing on base material limit state</sub>|
-<sub> [[Whitmore section width|NodeSteelWhitmoreSectionWidth]]</sub>|<sub>Width of Whitmore section</sub>|
-<sub> [[Extended single plate maximum plate thickness|NodeSteelExtendedSinglePlateMaxPlateThickness]]</sub>|<sub>Extended single plate maximum plate thickness</sub>|
-<sub> [[Extended single plate shear strength without stabilizer|NodeSteelExtendedSinglePlateShearStrengthWithoutStabilizer]]</sub>|<sub>Extended single plate shear strength if no stabilizer plates are added</sub>|
-<sub> [[Stabilized extended single plate torsional moment|NodeSteelStabilizedExtendedSinglePlateTorsionalMoment]]</sub>|<sub>Extended single plate design moment, to be compared with flexural strength of stabilized single plate</sub>|
-<sub> [[Stabilized extended single plate torsional strength|NodeSteelStabilizedExtendedSinglePlateTorsionalStrength]]</sub>|<sub>Torsional strength of extended single plate per AISC SCM Chapter 10</sub>|
-<sub> [[Extended single plate flexural buckling strength|NodeSteelExtendedSinglePlateFlexuralBucklingStrength]]</sub>|<sub>Flexural strength of extended single plate</sub>|
-<sub> [[Weld strength for outstanding legs of back to back angles|NodeSteelWeldStrengthForOutstandingLegsOfBacktoBackAngles]]</sub>|<sub>Weld strength for outstanding legs of back to back angles</sub>|
-<sub> [[Weld strength for vertical legs of seat|NodeSteelWeldStrengthForVerticalLegsOfSeat]]</sub>|<sub>Weld strength for vertical legs of seat</sub>|
-<sub> [[Triangular seat stiffener plate thickness to preclude buckling|NodeSteelTriangularSeatStiffenerPlateThicknessToPrecludeBuckling]]</sub>|<sub>Triangular seat stiffener plate thickness to preclude buckling</sub>|
-<sub> [[Triangular seat stiffener forces|NodeSteelTriangularSeatStiffenerForces]]</sub>|<sub>Triangular seat stiffener forces</sub>|
-<sub> [[Triangular seat stiffener strength|NodeSteelTriangularSeatStiffenerStrength]]</sub>|<sub>Triangular seat stiffener strength</sub>|
-<sub> [[Gusset plate configuration selection|NodeSteelGussetPlateConfigurationId]]</sub>|<sub>Gusset plate configuration selection</sub>|
-<sub> [[Gusset plate configuration compactness|NodeSteelGussetPlateConfigurationCompactness]]</sub>|<sub>Gusset plate configuration compactness</sub>|
-<sub> [[GussetPlateEffectiveCompressionLength|NodeSteelGussetPlateEffectiveCompressionLength]]</sub>|<sub>Gusset plate effective compression length</sub>|
-<sub> [[Minimum thickness of material supporting fillet weld|NodeSteelMinimumThicknessOfMaterialSupportingFilletWeld]]</sub>|<sub>Gusset plate effective compression length</sub>|
-<sub> [[Alpha ideal (gusset to column connection)|NodeSteelGussetToColumnConnectionAlphaIdeal]]</sub>|<sub>Distance from the face of the column flange or web to the ideal centroid of the gusset-to-beam connection for brace connection.</sub>|
-<sub> [[Beta ideal (gusset  to beam  connection)|NodeSteelGussetToBeamConnectionBetaIdeal]]</sub>|<sub>Distance from the face of the beam flange to the ideal centroid of the gusset-to-column connection for brace connection.</sub>|
-<sub> [[UFM  forces no moments at interfaces|NodeSteelUFMForcesNoMomentsAtInterfaces]]</sub>|<sub></sub>|
-<sub> [[UFM forces moment at beam gusset interface|NodeSteelUFMForcesMomentAtBeamGussetInterface]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when moment is present at BEAM-to-gusset interface. </sub>|
-<sub> [[UFM forces moment at column gusset interface|NodeSteelUFMForcesMomentAtColumnGussetInterface]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when moment is present at COLUMN-to-gusset interface. </sub>|
-<sub> [[UFM forces special case 1|NodeSteelUFMForcesSpecialCase1]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Non concentric connection case, when when the line of brace force goes through point with coordinate offsets x_brace, y_brace.</sub>|
-<sub> [[UFM forces special case 2|NodeSteelUFMForcesSpecialCase2]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when beam shear reaction contribution is reduced by a force  DeltaV_b.</sub>|
-<sub> [[UFM forces special case 3|NodeSteelUFMForcesSpecialCase3]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when gusset is connected to beam only.</sub>|
-<sub> [[Base plate|NodeSteelBasePlateShape]]</sub>|<sub>Base plate object required for calculations of minimum thickness etc.</sub>|
-<sub> [[Base plate shape selection|NodeSteelBasePlateShapeSelection]]</sub>|<sub>Base plate configuration selection</sub>|
-<sub> [[Base plate bearing strength|NodeSteelBasePlateBearingStrength]]</sub>|<sub>Base plate bearing strength</sub>|
-<sub> [[Concentrically loaded  base plate minimum thickness|NodeSteelConcentricallyLoadedBasePlateMinimumThickness]]</sub>|<sub>Concentrically loaded  base plate minimum thickness</sub>|
-<sub> [[Eccentically  loaded  base plate minimum thickness|NodeSteelEccenticallyLoadedBasePlateMinimumThickness]]</sub>|<sub>Eccentically  loaded  base plate minimum thickness</sub>|
-<sub> [[Tension loaded base plate minimum thickness|NodeSteelTensionLoadedBasePlateMinimumThickness]]</sub>|<sub>Tension loaded base plate minimum thickness</sub>|
+<sub> [[Beam cope case selection|Wosad.Steel.AISC10.Connection.AffectedElements.BeamCopeCase]]</sub>|<sub>Beam cope case selection</sub>|
+<sub> [[Bearing bolt combined tension and shear|Steel.AISC10.Connection.Bolted.ModifiedBoltShearStrength]]</sub>|<sub>Bearing bolt combined tension and shear</sub>|
+<sub> [[Bearing bolt shear strength|Steel.AISC10.Connection.Bolted.BearingBoltShearStrength]]</sub>|<sub>Bearing bolt shear strength</sub>|
+<sub> [[Bearing strength at bolt hole|Steel.AISC10.Connection.Bolted.BearingStrengthAtBoltHole]]</sub>|<sub>Bearing strength at bolt hole</sub>|
+<sub> [[Block shear strength|Steel.AISC10.Connection.AffectedElements.BlockShearStrength]]</sub>|<sub>Block shear strength</sub>|
+<sub> [[Bolt diameter selection|Wosad.Steel.AISC10.Connection.BoltDiameter]]</sub>|<sub>Selection of bolt diameter</sub>|
+<sub> [[Bolt faying surface selection|Wosad.Steel.AISC10.Connection.BoltFayingSurfaceClass]]</sub>|<sub>Bolt faying surface selection</sub>|
+<sub> [[Bolt filler case selection|Wosad.Steel.AISC10.Connection.BoltFillerCaseSelection]]</sub>|<sub>Bolt filler case selection</sub>|
+<sub> [[Bolt hole deformation selection|Wosad.Steel.AISC10.Connection.DeformationAtTheBoltHoleAtServiceLoad]]</sub>|<sub>Bolt hole deformation</sub>|
+<sub> [[Bolt hole type selection|Wosad.Steel.AISC10.Connection.TypeOfBoltHole]]</sub>|<sub>Bolt hole type</sub>|
+<sub> [[Bolt minimum edge distance|Steel.AISC10.Connection.Bolted.MinimumBoltEdgeDistance]]</sub>|<sub>Bolt minimum edge distance</sub>|
+<sub> [[Bolt clear distance|Steel.AISC10.Connection.Bolted.BoltClearDistance]]</sub>|<sub>Bolt minimum edge distance</sub>|
+<sub> [[Bolt nominal hole dimension|Steel.AISC10.Connection.Bolted.BoltHoleSize]]</sub>|<sub>Bolt nominal hole dimension</sub>|
+<sub> [[Bolt nominal shear stress|Steel.AISC10.Connection.Bolted.BearingBoltNominalShearStress]]</sub>|<sub>Bolt nominal shear stress from AISC Table J3.2</sub>|
+<sub> [[Bolt nominal tensile stress|Steel.AISC10.Connection.Bolted.BoltNominalTensileStress]]</sub>|<sub>Bolt nominal tensile stress from AISC Table J3.2</sub>|
+<sub> [[Bolt tensile strength|Steel.AISC10.Connection.Bolted.BoltTensileStrength]]</sub>|<sub>Bolt tensile strength</sub>|
+<sub> [[Bolt thread inclusion selection|Wosad.Steel.AISC10.Connection.ThreadCase]]</sub>|<sub>Bolt thread inclusion selection</sub>|
+<sub> [[Concentrated force flange local bending|Steel.AISC10.Connection.AffectedElements.FlangeLocalBending]]</sub>|<sub>Concentrated force flange local bending</sub>|
+<sub> [[Concentrated force web compression buckling|Steel.AISC10.Connection.AffectedElements.WebCompressionBuckling]]</sub>|<sub>Concentrated force web compression buckling</sub>|
+<sub> [[Concentrated force web local crippling |Steel.AISC10.Connection.AffectedElements.WebLocalCrippling]]</sub>|<sub>Concentrated force web local crippling </sub>|
+<sub> [[Concentrated force web local yielding|Steel.AISC10.Connection.AffectedElements.WebLocalYielding]]</sub>|<sub>Concentrated force web local yielding</sub>|
+<sub> [[Concentrated force web panel zone shear|Steel.AISC10.Connection.AffectedElements.WebPanelZoneShear]]</sub>|<sub>Concentrated force web panel zone shear</sub>|
+<sub> [[Concentrated force web sidesway buckling |Steel.AISC10.Connection.AffectedElements.WebSideswayBuckling]]</sub>|<sub>Concentrated force web sidesway buckling </sub>|
+<sub> [[Plate strength in compression |Steel.AISC10.Connection.AffectedElements.PlateStrengthInCompression]]</sub>|<sub>Connected element strength in compression </sub>|
+<sub> [[Connected element strength in flexure |Steel.AISC10.Connection.AffectedElements.ConnectedElementStrengthInFlexure]]</sub>|<sub>Connected element strength in flexure </sub>|
+<sub> [[Connected element strength in shear |Steel.AISC10.Connection.AffectedElements.ConnectedElementStrengthInShear]]</sub>|<sub>Connected element strength in shear </sub>|
+<sub> [[Connected element strength in tension |Steel.AISC10.Connection.AffectedElements.ConnectedElementStrengthInTension]]</sub>|<sub>Connected element strength in tension </sub>|
+<sub> [[Coped section strength in flexure|Steel.AISC10.Connection.AffectedElements.CopedSectionStrengthInFlexure]]</sub>|<sub>Coped section strength in flexure</sub>|
+<sub> [[Eccentrically loaded bolt group coefficient|Steel.AISC10.Connection.Bolted.BoltGroupCoefficient]]</sub>|<sub>Eccentrically loaded bolt group coefficient</sub>|
+<sub> [[Eccentrically loaded bolt group strength|Steel.AISC10.Connection.Bolted.BoltGroupStrength]]</sub>|<sub>Eccentrically loaded bolt group strength</sub>|
+<sub> [[Eccentrically loaded weld group coefficient|Steel.AISC10.Connection.Welded.FilletWeldGroupCoefficient]]</sub>|<sub>Eccentrically loaded weld group coefficient</sub>|
+<sub> [[Eccentrically loaded fillet weld group strength|Steel.AISC10.Connection.Welded.FilletWeldGroupEccentricLoadStrength]]</sub>|<sub>Eccentrically loaded fillet weld group strength</sub>|
+<sub> [[Concentrically loaded fillet weld group strength|Steel.AISC10.Connection.Welded.FilletWeldGroupConcentricLoadStrength]]</sub>|<sub>Concentrically loaded fillet weld group strength</sub>|
+<sub> [[Weld load type and direction|Wosad.Steel.AISC10.Connection.TypeOfLoadOnWeld]]</sub>|<sub>Load type and direction for weld</sub>|
+<sub> [[Prying action maximum tension force|Steel.AISC10.Connection.Bolted.MaximumTensileForceWithEffectsOfPryingAction]]</sub>|<sub>Prying action maximum tension force</sub>|
+<sub> [[Prying action minimum plate thickness|Steel.AISC10.Connection.Bolted.MinimumPlateThicknessEffectsOfPryingAction]]</sub>|<sub>Prying action minimum plate thickness</sub>|
+<sub> [[Slip-critical bolt combined tension and shear|Steel.AISC10.Connection.Bolted.SlipCriticalBoltCombinedTensionAndShear]]</sub>|<sub>Modified shear strength slip-critical bolt combined tension and shear </sub>|
+<sub> [[Slip-critical bolt shear strength|Steel.AISC10.Connection.Bolted.SlipCriticalBoltShearStrength]]</sub>|<sub>Slip-critical bolt shear strength</sub>|
+<sub> [[Stress distribution selection|Wosad.Steel.AISC10.Connection.ConnectionStressDistribution]]</sub>|<sub>Stress distribution selection</sub>|
+<sub> [[Weld group pattern selection|Wosad.Steel.AISC10.Connection.WeldGroupType]]</sub>|<sub>Weld group pattern selection</sub>|
+<sub> [[Weld minimum size|Steel.AISC10.Connection.Welded.MinimumWeldSize]]</sub>|<sub>Weld minimum size</sub>|
+<sub> [[Weld strength|Steel.AISC10.Connection.Welded.WeldStrength]]</sub>|<sub>Weld strength</sub>|
+<sub> [[Weld type selection|Wosad.Steel.AISC10.Connection.TypeOfWeld]]</sub>|<sub>Weld type selection</sub>|
+<sub> [[Shear area case selection|Wosad.Steel.AISC10.Connection.ShearAreaCaseSelection]]</sub>|<sub>Case selection for shear area calculations in affected elements in connections (block shear, shear yielding, shear rupture).</sub>|
+<sub> [[Bolt group shear and tension areas|Steel.AISC10.Connection.AffectedElements.BoltGroupShearAndTensionAreas]]</sub>|<sub>Net and gross shear and tension areas for block shear, shear yielding and shear rupture calculations</sub>|
+<sub> [[Bolt group bearing strength|Steel.AISC10.Connection.AffectedElements.BoltGroupBearingStrength]]</sub>|<sub>Strength of bolt group for the bearing on base material limit state</sub>|
+<sub> [[Whitmore section width|Steel.AISC10.Connection.AffectedElements.WhitmoreSectionWidth]]</sub>|<sub>Width of Whitmore section</sub>|
+<sub> [[Extended single plate maximum plate thickness|Steel.AISC10.Connection.SpecialCase.ExtendedSinglePlate.ExtendedSinglePlateMaxPlateThickness]]</sub>|<sub>Extended single plate maximum plate thickness</sub>|
+<sub> [[Extended single plate shear strength without stabilizer|Steel.AISC10.Connection.SpecialCase.ExtendedSinglePlate.ExtendedSinglePlateShearStrengthWithoutStabilizer]]</sub>|<sub>Extended single plate shear strength if no stabilizer plates are added</sub>|
+<sub> [[Stabilized extended single plate torsional moment|Steel.AISC10.Connection.SpecialCase.ExtendedSinglePlate.StabilizedExtendedSinglePlateTorsionalMoment]]</sub>|<sub>Extended single plate design moment, to be compared with flexural strength of stabilized single plate</sub>|
+<sub> [[Stabilized extended single plate torsional strength|Steel.AISC10.Connection.SpecialCase.ExtendedSinglePlate.StabilizedExtendedSinglePlateTorsionalStrength]]</sub>|<sub>Torsional strength of extended single plate per AISC SCM Chapter 10</sub>|
+<sub> [[Extended single plate flexural buckling strength|Steel.AISC10.Connection.SpecialCase.ExtendedSinglePlate.ExtendedSinglePlateFlexuralBucklingStrength]]</sub>|<sub>Flexural strength of extended single plate</sub>|
+<sub> [[Weld strength for outstanding legs of back to back angles|Steel.AISC10.Connection.SpecialCase.DoubleAngle.WeldStrengthForOutstandingLegsOfBacktoBackAngles]]</sub>|<sub>Weld strength for outstanding legs of back to back angles</sub>|
+<sub> [[Weld strength for vertical legs of seat|Steel.AISC10.Connection.SpecialCase.Seated.WeldStrengthForVerticalLegsOfSeat]]</sub>|<sub>Weld strength for vertical legs of seat</sub>|
+<sub> [[Triangular seat stiffener plate thickness to preclude buckling|Steel.AISC10.Connection.SpecialCase.Seated.TriangularSeatStiffenerPlateThicknessToPrecludeBuckling]]</sub>|<sub>Triangular seat stiffener plate thickness to preclude buckling</sub>|
+<sub> [[Triangular seat stiffener forces|Steel.AISC10.Connection.SpecialCase.Seated.TriangularSeatStiffenerForces]]</sub>|<sub>Triangular seat stiffener forces</sub>|
+<sub> [[Triangular seat stiffener strength|Steel.AISC10.Connection.SpecialCase.Seated.TriangularSeatStiffenerStrength]]</sub>|<sub>Triangular seat stiffener strength</sub>|
+<sub> [[Gusset plate configuration selection|Wosad.Steel.AISC10.Connection.GussetPlateConfigurationId]]</sub>|<sub>Gusset plate configuration selection</sub>|
+<sub> [[Gusset plate configuration compactness|Steel.AISC10.Connection.AffectedElements.GussetPlateConfigurationCompactness]]</sub>|<sub>Gusset plate configuration compactness</sub>|
+<sub> [[GussetPlateEffectiveCompressionLength|Steel.AISC10.Connection.AffectedElements.GussetPlateEffectiveCompressionLength]]</sub>|<sub>Gusset plate effective compression length</sub>|
+<sub> [[Minimum thickness of material supporting fillet weld|Steel.AISC10.Connection.AffectedElements.MinimumThicknessOfMaterialSupportingFilletWeld]]</sub>|<sub>Gusset plate effective compression length</sub>|
+<sub> [[Alpha ideal (gusset to column connection)|Steel.AISC10.Connection.UniformForceMethod.GussetToColumnConnectionAlphaIdeal]]</sub>|<sub>Distance from the face of the column flange or web to the ideal centroid of the gusset-to-beam connection for brace connection.</sub>|
+<sub> [[Beta ideal (gusset  to beam  connection)|Steel.AISC10.Connection.UniformForceMethod.GussetToBeamConnectionBetaIdeal]]</sub>|<sub>Distance from the face of the beam flange to the ideal centroid of the gusset-to-column connection for brace connection.</sub>|
+<sub> [[UFM  forces no moments at interfaces|Steel.AISC10.Connection.UniformForceMethod.UFMForcesNoMomentsAtInterfaces]]</sub>|<sub></sub>|
+<sub> [[UFM forces moment at beam gusset interface|Steel.AISC10.Connection.UniformForceMethod.UFMForcesMomentAtBeamGussetInterface]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when moment is present at BEAM-to-gusset interface. </sub>|
+<sub> [[UFM forces moment at column gusset interface|Steel.AISC10.Connection.UniformForceMethod.UFMForcesMomentAtColumnGussetInterface]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when moment is present at COLUMN-to-gusset interface. </sub>|
+<sub> [[UFM forces special case 1|Steel.AISC10.Connection.UniformForceMethod.UFMForcesSpecialCase1]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Non concentric connection case, when when the line of brace force goes through point with coordinate offsets x_brace, y_brace.</sub>|
+<sub> [[UFM forces special case 2|Steel.AISC10.Connection.UniformForceMethod.UFMForcesSpecialCase2]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when beam shear reaction contribution is reduced by a force  DeltaV_b.</sub>|
+<sub> [[UFM forces special case 3|Steel.AISC10.Connection.UniformForceMethod.UFMForcesSpecialCase3]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when gusset is connected to beam only.</sub>|
+<sub> [[Base plate|Steel.AISC10.Connection.BasePlateShape.BasePlateShape]]</sub>|<sub>Base plate object required for calculations of minimum thickness etc.</sub>|
+<sub> [[Base plate shape selection|Wosad.Steel.AISC10.Connection.BasePlateShapeSelection]]</sub>|<sub>Base plate configuration selection</sub>|
+<sub> [[Base plate bearing strength|Steel.AISC10.Connection.BasePlate.BasePlateBearingStrength]]</sub>|<sub>Base plate bearing strength</sub>|
+<sub> [[Concentrically loaded  base plate minimum thickness|Steel.AISC10.Connection.BasePlate.ConcentricallyLoadedBasePlateMinimumThickness]]</sub>|<sub>Concentrically loaded  base plate minimum thickness</sub>|
+<sub> [[Eccentically  loaded  base plate minimum thickness|Steel.AISC10.Connection.BasePlate.EccenticallyLoadedBasePlateMinimumThickness]]</sub>|<sub>Eccentically  loaded  base plate minimum thickness</sub>|
+<sub> [[Tension loaded base plate minimum thickness|Steel.AISC10.Connection.BasePlate.TensionLoadedBasePlateMinimumThickness]]</sub>|<sub>Tension loaded base plate minimum thickness</sub>|
+
+
 
