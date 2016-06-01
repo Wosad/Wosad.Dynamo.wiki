@@ -154,7 +154,6 @@ Below is the list of available nodes:
 <sub> [[UFM forces special case 2|Steel.AISC10.Connection.UniformForceMethod.UFMForcesSpecialCase2]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when beam shear reaction contribution is reduced by a force  DeltaV_b.</sub>|
 <sub> [[UFM forces special case 3|Steel.AISC10.Connection.UniformForceMethod.UFMForcesSpecialCase3]]</sub>|<sub>Connection interface forces per Uniform Force Method for brace connection.  Case when gusset is connected to beam only.</sub>|
 <sub> [[Base plate|Steel.AISC10.Connection.BasePlateShape.BasePlateShape]]</sub>|<sub>Base plate object required for calculations of minimum thickness etc.</sub>|
-<sub> [[Base plate shape selection|Steel.AISC10.Connection.BasePlateShapeSelection]]</sub>|<sub>Base plate configuration selection</sub>|
 <sub> [[Base plate bearing strength|Steel.AISC10.Connection.BasePlate.BasePlateBearingStrength]]</sub>|<sub>Base plate bearing strength</sub>|
 <sub> [[Concentrically loaded  base plate minimum thickness|Steel.AISC10.Connection.BasePlate.ConcentricallyLoadedBasePlateMinimumThickness]]</sub>|<sub>Concentrically loaded  base plate minimum thickness</sub>|
 <sub> [[Eccentically  loaded  base plate minimum thickness|Steel.AISC10.Connection.BasePlate.EccenticallyLoadedBasePlateMinimumThickness]]</sub>|<sub>Eccentically  loaded  base plate minimum thickness</sub>|
