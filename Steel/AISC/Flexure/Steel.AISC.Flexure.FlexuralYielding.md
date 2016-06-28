@@ -1,7 +1,7 @@
 [[/images/Steel.AISC.Flexure.FlexuralYielding.Large.png]]
 
 #Flexural yielding#
-Flexural yielding
+Flexural yielding per AISC spec equation F2-1
 ##Input parameters:##
 * Shape
 * BendingAxis
