@@ -1,7 +1,7 @@
 [[/images/Steel.AISC.Flexure.FlexuralLateralTorsionalBuckling.Large.png]]
 
 #Flexural lateral-torsional buckling#
-Flexural lateral-torsional buckling
+Flexural lateral-torsional buckling: For lateral-torsional buckling, the provisions of Section F2.2 shall apply.
 ##Input parameters:##
 * Shape
 * BendingAxis
