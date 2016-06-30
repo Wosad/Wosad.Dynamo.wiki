@@ -1,11 +1,8 @@
 [[/images/Steel.AISC.Flexure.FlexuralLateralTorsionalBuckling.Large.png]]
 
 #Flexural lateral-torsional buckling#
-Flexural lateral-torsional buckling: For flexural lateral-torsional buckling, the provisions of Section F2.2 shall apply.
+Flexural lateral-torsional buckling: For flexural lateral-torsional buckling, the provisions of Section F2.2 applies.
 
-Compression flange local buckling: M_n=M_p-(M_p-0.7*F_y*S_x )((λ-λ_pf)/(λ_rf-λ_pf )) (F3-1)
-
-For sections with slender flanges: M_n= (0.9*E*k_c*S_x)/λ^2 
 ##Input parameters:##
 * Shape
 * BendingAxis
