@@ -4,7 +4,7 @@
 Flexural lateral-torsional buckling: 
 
 For:
-* DOUBLY SYMMETRIC COMPACT I-SHAPED MEMBERS AND CHANNELS BENT ABOUT THEIR MAJOR AXIS see:[Code](https://github.com/Wosad/Wosad.Design/blob/master/Wosad.Steel/AISC/AISC360v10/F_Flexure/I/F2-I%20DoublySymmetricCompact/LTB.cs) AISC (F2-2) APPLIES
+* DOUBLY SYMMETRIC COMPACT I-SHAPED MEMBERS AND CHANNELS BENT ABOUT THEIR MAJOR AXIS, AISC (F2-2) APPLIES see:[Code](https://github.com/Wosad/Wosad.Design/blob/master/Wosad.Steel/AISC/AISC360v10/F_Flexure/I/F2-I%20DoublySymmetricCompact/LTB.cs)
 
 * DOUBLY SYMMETRIC I-SHAPED MEMBERS WITH COMPACT WEBS AND NONCOMPACT OR SLENDER FLANGES BENT ABOUT THEIR MAJOR AXIS see: AISC (F2-2)[Code](https://github.com/Wosad/Wosad.Design/blob/master/Wosad.Steel/AISC/AISC360v10/F_Flexure/I/F2-I%20DoublySymmetricCompact/LTB.cs)
 
