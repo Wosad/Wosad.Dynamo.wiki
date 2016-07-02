@@ -7,6 +7,8 @@
 
 * F3. DOUBLY SYMMETRIC I-SHAPED MEMBERS WITH COMPACT WEBS AND NONCOMPACT OR SLENDER FLANGES BENT ABOUT THEIR MAJOR AXIS, AISC (F2-2) APPLIES. SEE:[Code](https://github.com/Wosad/Wosad.Design/blob/master/Wosad.Steel/AISC/AISC360v10/F_Flexure/I/F2-I%20DoublySymmetricCompact/LTB.cs)
 
+* F4. OTHER I-SHAPED MEMBERS WITH COMPACT OR NONCOMPACT WEBS BENT ABOUT THEIR MAJOR AXIS, AISC (F4-2) APPLIES. SEE:[Code](https://github.com/Wosad/Wosad.Design/blob/master/Wosad.Steel/AISC/AISC360v10/F_Flexure/I/F2-I%20DoublySymmetricCompact/LTB.cs)
+
 ##Input parameters:##
 * Shape
 * BendingAxis
